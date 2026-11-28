@@ -1,0 +1,33 @@
+name: One-click Supabase comments setup
+
+on:
+  workflow_dispatch:
+    inputs:
+      organization_slug:
+        description: 'Supabase organization slug (leave empty to auto-detect)'
+        required: false
+        type: string
+      project_name:
+        description: 'Supabase project name'
+        required: false
+        default: 'ielts-youtube-lab'
+        type: string
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Provision Supabase and configure this repository
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_ORG_SLUG: ${{ inputs.organization_slug }}
+          SUPABASE_PROJECT_NAME: ${{ inputs.project_name }}
+        run: node scripts/setup-comments.mjs

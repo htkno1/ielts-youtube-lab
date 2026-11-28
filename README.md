@@ -92,19 +92,23 @@ There are two storage modes:
 | `local` (default) | Supabase variables are absent | Comments are saved in the visitor's browser only. Clearly labelled “Saved on this device”. No account or setup needed. |
 | `shared` | Supabase variables are set | Comments are stored in Supabase and visible to everyone. Labelled “Shared with everyone”. |
 
-### Activate shared comments (one-time setup)
+### Activate shared comments — one click
 
-1. Create a **free** project at <https://supabase.com> (signing in with GitHub is easiest).
-2. Open **SQL Editor** in that project, paste the whole contents of [`supabase/migrations/0001_comments.sql`](supabase/migrations/0001_comments.sql) and click **Run**. This creates the `comments` table, indexes and append-only Row Level Security policies (public can read and insert, nobody can edit or delete via the anon key).
-3. Open **Project Settings → API** and copy the **Project URL** and the **anon public** key.
-4. In this GitHub repo go to **Settings → Variables and secrets → Variables → Actions** and create:
-   - `VITE_SUPABASE_URL` = the Project URL
-   - `VITE_SUPABASE_ANON_KEY` = the anon public key
-5. Re-run the **Deploy to GitHub Pages** workflow (Actions → Deploy to GitHub Pages → Run workflow). The build picks up the variables and the badge on the site changes to “Shared with everyone”.
+`.github/workflows/setup-comments.yml` + `scripts/setup-comments.mjs` do the whole provisioning through the Supabase Management API:
 
-The anon key is designed to be public in a browser; the RLS policies are what protect the table. No service-role key is used or committed. Because the project must be created on your own Supabase account, this repository cannot create it automatically.
+1. [Create a Supabase personal access token](https://supabase.com/dashboard/account/tokens) (scopes: `projects:write`, `secrets:write`, `database:write`, `organizations:read`, or use a Legacy token).
+2. Add it as an Actions secret named `SUPABASE_ACCESS_TOKEN` in **Settings → Secrets and variables → Actions → New repository secret**.
+3. Open **Actions → One-click Supabase comments setup → Run workflow** (optionally pass an organization slug; otherwise the first organization is used).
 
-For local testing of `shared` mode, put the same two values in a `.env.local` file (git-ignored).
+The workflow then automatically: detects the organization → creates (or reuses) a free project named `ielts-youtube-lab` → waits until it is healthy → applies all SQL statements from `supabase/migrations/0001_comments.sql` → obtains the publishable key → creates/updates `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` and `SUPABASE_PROJECT_REF` as Actions variables → triggers a new Pages deployment. The badge on the site changes to **“Shared with everyone”**.
+
+Creating a Supabase account/token is the one step that cannot be automated by the repository: Supabase is an external service and a personal token must be issued by its owner. Everything after that is automatic. For local testing of `shared` mode, put the two `VITE_SUPABASE_*` values in a `.env.local` file (git-ignored).
+
+### Manual alternative
+
+Create a free project at <https://supabase.com>, paste [`supabase/migrations/0001_comments.sql`](supabase/migrations/0001_comments.sql) into the SQL Editor, copy the Project URL and anon public key from **Project Settings → API**, add them as the two Actions variables above, and re-run the deploy workflow.
+
+The publishable/anon key is designed to be public in a browser; the RLS policies are what protect the table. No service-role key is used or committed.
 
 ## Automation
 
