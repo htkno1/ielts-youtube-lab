@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
+    inputs:
+      max_videos:
+        description: 'Maximum new videos to add in this run'
+        required: false
+        default: '10'
+        type: string
 
 permissions:
   contents: write
@@ -26,7 +32,7 @@ jobs:
       - name: Discover and refresh videos
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          MAX_VIDEOS_PER_RUN: '10'
+          MAX_VIDEOS_PER_RUN: ${{ inputs.max_videos || '10' }}
         run: node scripts/update-videos.mjs | tee update-report.txt
       - name: Commit refreshed dataset
         run: |
