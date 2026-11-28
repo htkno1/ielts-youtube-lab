@@ -78,6 +78,8 @@ npm run preview
 1. **No API key (current configuration).** `scripts/update-videos.mjs` reads public YouTube RSS feeds for the channel IDs in `scripts/channels.json`, filters to IELTS-related titles, deduplicates, and verifies each candidate before adding it.
 2. **With an API key.** Add a repository Actions secret named `YOUTUBE_API_KEY`. The same script then uses YouTube Data API v3 `search.list` with five conservative queries (≈500 quota units per run) and verifies candidates before adding them. `MAX_VIDEOS_PER_RUN` (default `10`) caps additions. The secret is never written to the dataset or frontend bundle.
 
+GitHub Actions IPs can receive `LOGIN_REQUIRED` on YouTube watch pages. In that case, new candidates are still verified with the public oEmbed endpoint and added with unknown statistics set to `null`; existing entries are never overwritten with incomplete metadata. Local collection (`npm run collect`) always uses full watch-page metadata.
+
 ## Automation
 
 - `.github/workflows/deploy.yml`: on every push to `main`, runs lint, typecheck, tests and build, then uploads the artifact and deploys to GitHub Pages.

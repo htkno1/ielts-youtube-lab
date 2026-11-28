@@ -91,7 +91,7 @@ function titleKey(video) {
 let changed = false
 if (fresh.length > 0) {
   const existingTitles = new Set(dataset.videos.map(titleKey))
-  const results = await collectMany(fresh, { concurrency: 4 })
+  const results = await collectMany(fresh, { concurrency: 4, allowOembedFallback: true })
   const accepted = results
     .filter((result) => result.ok)
     .map((result) => result.video)
