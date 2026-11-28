@@ -15,6 +15,7 @@
     "update:videos": "node scripts/update-videos.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

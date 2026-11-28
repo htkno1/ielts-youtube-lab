@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 import type { Video } from '../types'
 import { formatCount, formatDate, formatDuration, formatUpdated, UNAVAILABLE } from '../lib/format'
 import { VideoCard } from './VideoCard'
+import Comments from './Comments'
 
 interface Props {
   video: Video
@@ -126,6 +127,14 @@ export default function VideoDetail({ video, related }: Props) {
             </div>
           )}
         </aside>
+      </div>
+
+      <div className="mt-16">
+        <Comments
+          threadId={`video:${video.id}`}
+          title="Discuss this video"
+          intro="Leave a question, note or band-score tip. Add a name or leave it blank for a random one."
+        />
       </div>
 
       {related.length > 0 && (

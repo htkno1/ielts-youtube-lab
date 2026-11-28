@@ -9,6 +9,7 @@ import { DEFAULT_FILTERS, filterAndSortVideos } from './lib/filters'
 import { formatDate, formatUpdated } from './lib/format'
 import { parseHash } from './lib/router'
 import { VideoCard } from './components/VideoCard'
+import Comments from './components/Comments'
 
 const VideoDetail = lazy(() => import('./components/VideoDetail'))
 
@@ -309,6 +310,12 @@ function AboutView() {
             This is an independent study index. It is not affiliated with IELTS, Cambridge, the British Council, IDP or any creator. Video availability and embedding settings are controlled by YouTube and creators; if a video becomes private or restricted, its embed may stop working even though the metadata snapshot remains. Always consult official IELTS sources for exam rules and scoring.
           </p>
         </section>
+
+        <Comments
+          threadId="site"
+          title="Site feedback"
+          intro="Suggest a video, report a broken embed, or just say hello. Name is optional — leave it blank and we'll pick a random one for you."
+        />
       </div>
     </main>
   )
