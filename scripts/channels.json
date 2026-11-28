@@ -1,0 +1,49 @@
+{
+  "_comment": "Channels used by the no-key RSS discovery in the weekly workflow.",
+  "channels": [
+    {
+      "id": "UCma8KjLASIPWm_mtBy7Q4OA",
+      "name": "Academic IELTS Coach"
+    },
+    {
+      "id": "UCQ3A7Dnyz1_Fxaa5BCzAPMA",
+      "name": "AcademicEnglishHelp"
+    },
+    {
+      "id": "UCOtm57EUdtsWqQY7xtfTUBA",
+      "name": "Asad Yaqub IELTS"
+    },
+    {
+      "id": "UCglDIsg_Z9mE2oT9hsrbzFA",
+      "name": "E2 IELTS"
+    },
+    {
+      "id": "UCrxPY6caaroRQXtt2sxOqhQ",
+      "name": "English Pro Tips - IELTS Preparation"
+    },
+    {
+      "id": "UCrUWzhvAgaq6SYXGHoOTxQQ",
+      "name": "ESL MASTERY"
+    },
+    {
+      "id": "UCRA4UOCBRgv2w9b59pDMyvQ",
+      "name": "Fastrack IELTS"
+    },
+    {
+      "id": "UCXg7gy4XmPZEGr4kumPNGyQ",
+      "name": "IELTS Advantage"
+    },
+    {
+      "id": "UC2bakveoV-5Cp0adALaAHrQ",
+      "name": "Ross IELTS Academy"
+    },
+    {
+      "id": "UCiooIcx7Slmuczo6HkaE41g",
+      "name": "TakeIELTS Official"
+    },
+    {
+      "id": "UCIgELCOfrcYA9jWF4TOJUnQ",
+      "name": "The IELTS Listening Test"
+    }
+  ]
+}

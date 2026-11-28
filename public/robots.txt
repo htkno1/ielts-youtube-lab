@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://htkno1.github.io/ielts-youtube-lab/sitemap.xml

@@ -1,0 +1,1431 @@
+{
+  "lastUpdated": "2026-11-28T12:46:33.387Z",
+  "topic": "IELTS preparation",
+  "description": "Publicly available IELTS preparation videos, organized by skill and study format. Metadata is read from public YouTube watch pages and oEmbed; no transcripts or copyrighted media are copied.",
+  "collectionMethod": "public_watch_page_metadata + youtube_oembed; weekly:public_channel_rss; weekly:public_channel_rss",
+  "apiKeyUsed": false,
+  "sources": [
+    {
+      "name": "YouTube public watch pages",
+      "url": "https://www.youtube.com/",
+      "note": "Titles, dates, view/like counts, duration, channel IDs and public descriptions."
+    },
+    {
+      "name": "YouTube oEmbed endpoint",
+      "url": "https://www.youtube.com/oembed",
+      "note": "Title and author verification without an API key."
+    },
+    {
+      "name": "Web search discovery",
+      "url": "https://www.google.com/search?q=site%3Ayoutube.com+IELTS+preparation",
+      "note": "Initial public video discovery."
+    }
+  ],
+  "videos": [
+    {
+      "id": "bwRtEj5ifos",
+      "title": "IELTS Reading Practice Test 2026 With Answers | IELTS Academic Reading Practice Test 2026with answer",
+      "description": "IELTS Reading Practice Test 2026 With Answers | 28.11.2026 | IELTS Academic Reading Practice Test\n\nWelcome to IELTS Academic Coach ! This full-length IELTS Reading Practice Test 2026 is designed for students preparing for the IELTS Academic exam. Practice real exam-style passages and questions to improve your reading speed, accuracy, and band score.\n\n✅ Test Date: 28 Nov, 2026 \n✅ Includes: 3 reading passages + full set of answers\n✅ Format: Just like the real IELTS exam\n✅ Ideal for: Band 6 to Band 8 level students\n✅ Free and copyright-free practice test\n\n🔗 Practice more on our website: https://www.ieltsbykamal.com\n\n🔗 Academic Reading Practice Test 2026 : https://www.ieltsbykamal.com/p/ielts-academic-reading-practice-tests.html\n\n🔗 IELTS Academic Reading 2026: Complete Tips, Tricks & Strategies for Every Question Type (Band 8–9 Guide) : https://www.ieltsbykamal.com/2026/01/ultimate-bluepr",
+      "summary": "IELTS Reading Practice Test 2026 With Answers | 28.11.2026 | IELTS Academic Reading Practice Test Welcome to IELTS Academic Coach ! This full-length IELTS Reading Practice Test 2026 is designed for students preparing for the IELTS Academic exam. Practice real exam-style passages and questions to improve your reading speed, accuracy, and band score. ✅ Test Date: 28 Nov, 2026",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "Academic IELTS Coach",
+        "id": "UCma8KjLASIPWm_mtBy7Q4OA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/bwRtEj5ifos/default.jpg",
+        "medium": "https://i.ytimg.com/vi/bwRtEj5ifos/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/bwRtEj5ifos/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/bwRtEj5ifos/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-11-27T19:30:08-08:00",
+      "durationSeconds": 3654,
+      "viewCount": 44,
+      "likeCount": 4,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Practice test",
+        "Speed & vocabulary"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts reading practice test 2026 with answers",
+        "reading ielts practice test with answers",
+        "ielts reading practice test",
+        "ielts academic reading test",
+        "ielts reading test academic",
+        "ielts academic reading practice test 2026 with answers",
+        "academic reading ielts practice test with answers",
+        "reading academic ielts practice test",
+        "ielts reading practice test 2026 with answers academic 7",
+        "ielts reading practice test 2026 with answers academic",
+        "ielts academic reading practice"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=bwRtEj5ifos",
+      "embedUrl": "https://www.youtube.com/embed/bwRtEj5ifos",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=bwRtEj5ifos&hl=en",
+      "retrievedAt": "2026-11-28T12:46:04.426Z"
+    },
+    {
+      "id": "ab8CL0Kpc4U",
+      "title": "IELTS LISTENING PRACTICE TEST 2026 WITH ANSWERS | 14.11.2026",
+      "description": "In ielts listening test video, we are providing you with a listening practice test in order to help you prepare for the IELTS Listening Test 2026. This practice test has the same structure as the actual test, so if you are able to pass it, you are well on your way to a successful score.\n\nIf you are interested in taking the IELTS Listening Test, then be sure to check out this video. We will provide you with a listening practice test so that you can prepare for the test and achieve a high score. Thanks for watching!\n\nThe IELTS Listening Test IELTS Candidate DO LISTENING TEST IMPROVE YOUR SKILLS :- You will be given time to read through the questions before you listen.  You will hear each recording of the Listening test only once.\nAs you listen, write your answers on the question paper. At the end of the test, you will have 10 minutes to transfer your answers to the answer sheet in pencil. ",
+      "summary": "In ielts listening test video, we are providing you with a listening practice test in order to help you prepare for the IELTS Listening Test 2026. This practice test has the same structure as the actual test, so if you are able to pass it, you are well on your way to a successful score. If you are interested in taking the IELTS Listening Test, then be sure to check out this video. We will provide you with a listen…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "The IELTS Listening Test",
+        "id": "UCIgELCOfrcYA9jWF4TOJUnQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/ab8CL0Kpc4U/default.jpg",
+        "medium": "https://i.ytimg.com/vi/ab8CL0Kpc4U/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/ab8CL0Kpc4U/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/ab8CL0Kpc4U/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-11-13T20:30:32-08:00",
+      "durationSeconds": 1766,
+      "viewCount": 21708,
+      "likeCount": 174,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [
+        "Practice test"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts",
+        "ielts listening",
+        "the ielts listening test",
+        "listening ielts practice",
+        "listening test",
+        "IELTS",
+        "listening",
+        "ielts test",
+        "listening new",
+        "latest ielts listening test",
+        "ielts preparation",
+        "listening ielts"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=ab8CL0Kpc4U",
+      "embedUrl": "https://www.youtube.com/embed/ab8CL0Kpc4U",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=ab8CL0Kpc4U&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.170Z"
+    },
+    {
+      "id": "1JnMFXMwzCY",
+      "title": "The ONLY IELTS Writing Task 2 Strategy You Need in 2027",
+      "description": "🚀 IELTS VIP COURSE: 10% Off  →  https://bit.ly/47TYEPM \n________________________________________________________________________\n👉 The Birthday Cake Strategy Workbook PDF → https://bit.ly/4yOJEgY \n\nWant to get Band 7, 8, or 9 in IELTS Writing Task 2? It all starts with the official marking criteria, the same paper examiners use to give your score.\n\nIn this video, you’ll learn the simple “birthday cake” strategy to understand it:\n\n✅ How to pick simple ideas that answer the question\n✅ Why one clear idea beats nine ideas in a paragraph\n✅ How to explain your ideas so anyone can understand\n✅ What examiners really want to see\n\nYou’ll see real student essays before and after feedback!\n\n📄 Get your free workbook with samples and exercises in the description!\n\n0:00 Mastering the IELTS Writing Marking Criteria\n1:52 The Birthday Cake Strategy for IELTS Essays\n6:13 Analyzing the Question Before Yo",
+      "summary": "Want to get Band 7, 8, or 9 in IELTS Writing Task 2? It all starts with the official marking criteria, the same paper examiners use to give your score. In this video, you’ll learn the simple “birthday cake” strategy to understand it: ✅ How to pick simple ideas that answer the question",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/1JnMFXMwzCY/default.jpg",
+        "medium": "https://i.ytimg.com/vi/1JnMFXMwzCY/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/1JnMFXMwzCY/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/1JnMFXMwzCY/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-10-30T05:00:39-07:00",
+      "durationSeconds": 1755,
+      "viewCount": 144301,
+      "likeCount": 2788,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "IELTS writing task 2",
+        "IELTS task 2",
+        "IELTS academic writing",
+        "IELTS general training writing",
+        "band 9 IELTS writing",
+        "band 8 IELTS writing",
+        "band 6.5 to band 8",
+        "IELTS essay structure",
+        "IELTS model answer",
+        "IELTS sample essay",
+        "planning writing checking"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=1JnMFXMwzCY",
+      "embedUrl": "https://www.youtube.com/embed/1JnMFXMwzCY",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=1JnMFXMwzCY&hl=en",
+      "retrievedAt": "2026-11-28T12:46:05.957Z"
+    },
+    {
+      "id": "Jsh3u6npwEw",
+      "title": "IELTS LISTENING PRACTICE TEST 2026 WITH ANSWERS | 27.10.2026",
+      "description": "In ielts listening test video, we are providing you with a listening practice test in order to help you prepare for the IELTS Listening Test 2026. This practice test has the same structure as the actual test, so if you are able to pass it, you are well on your way to a successful score.\n\nIf you are interested in taking the IELTS Listening Test, then be sure to check out this video. We will provide you with a listening practice test so that you can prepare for the test and achieve a high score. Thanks for watching!\n\nThe IELTS Listening Test IELTS Candidate DO LISTENING TEST IMPROVE YOUR SKILLS :- You will be given time to read through the questions before you listen.  You will hear each recording of the Listening test only once.\nAs you listen, write your answers on the question paper. At the end of the test, you will have 10 minutes to transfer your answers to the answer sheet in pencil. ",
+      "summary": "In ielts listening test video, we are providing you with a listening practice test in order to help you prepare for the IELTS Listening Test 2026. This practice test has the same structure as the actual test, so if you are able to pass it, you are well on your way to a successful score. If you are interested in taking the IELTS Listening Test, then be sure to check out this video. We will provide you with a listen…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "The IELTS Listening Test",
+        "id": "UCIgELCOfrcYA9jWF4TOJUnQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/Jsh3u6npwEw/default.jpg",
+        "medium": "https://i.ytimg.com/vi/Jsh3u6npwEw/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/Jsh3u6npwEw/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/Jsh3u6npwEw/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-10-26T21:30:39-07:00",
+      "durationSeconds": 1649,
+      "viewCount": 21929,
+      "likeCount": 204,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [
+        "Practice test"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts",
+        "ielts listening",
+        "the ielts listening test",
+        "listening ielts practice",
+        "listening test",
+        "IELTS",
+        "listening",
+        "ielts test",
+        "listening new",
+        "latest ielts listening test",
+        "ielts preparation",
+        "listening ielts"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=Jsh3u6npwEw",
+      "embedUrl": "https://www.youtube.com/embed/Jsh3u6npwEw",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=Jsh3u6npwEw&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.243Z"
+    },
+    {
+      "id": "f4IqChsROhM",
+      "title": "IELTS Listening Practice Test 1 with Answers | Cambridge-Style Full 40 Questions",
+      "description": "Take this test online and get your score: https://eslmastery.org/ielts/listening/test-1/\n\nFull IELTS Listening practice in exam format, Cambridge-style: 4 sections, 40 questions, audio plays once, 10 minutes to transfer your answers, answer key at the end. Work out your band-score range and find the section that costs you most marks. Original practice test by ESL Mastery. Like and subscribe for weekly IELTS listening practice.\n\nIELTS Listening Practice Test 1 with Answers | Full 40-Question Test, Sections 1-4, Audio Once Only\nPractise for the IELTS Listening test with a full 4-section, 40-question practice test in the real exam format. Each recording plays once, there is reading time before every set of questions, 10 minutes to transfer your answers, and the full answer key is at the end of the video.\n\nWHAT YOU GET\n- A full IELTS listening practice test: 4 sections, 40 questions, about 3",
+      "summary": "IELTS Listening Practice Test 1 with Answers | Full 40-Question Test, Sections 1-4, Audio Once Only Practise for the IELTS Listening test with a full 4-section, 40-question practice test in the real exam format. Each recording plays once, there is reading time before every set of questions, 10 minutes to transfer your answers, and the full answer key is at the end of the video. - A full IELTS listening practice te…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "ESL MASTERY",
+        "id": "UCrUWzhvAgaq6SYXGHoOTxQQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/f4IqChsROhM/default.jpg",
+        "medium": "https://i.ytimg.com/vi/f4IqChsROhM/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/f4IqChsROhM/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/f4IqChsROhM/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-10-16T07:35:16-07:00",
+      "durationSeconds": 2104,
+      "viewCount": 421,
+      "likeCount": 8,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [
+        "Practice test"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts listening test",
+        "ielts listening practice test",
+        "ielts listening practice test with answers",
+        "listening ielts practice test",
+        "ielts listening practice",
+        "ielts listening",
+        "ielts listening 2026",
+        "ielts listening full test",
+        "ielts listening test with answers",
+        "ielts practice test",
+        "ielts listening answer key",
+        "ielts listening test 1"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=f4IqChsROhM",
+      "embedUrl": "https://www.youtube.com/embed/f4IqChsROhM",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=f4IqChsROhM&hl=en",
+      "retrievedAt": "2026-11-28T12:46:32.758Z"
+    },
+    {
+      "id": "x-_vHUzm3b4",
+      "title": "IELTS Writing Task 2 Essay Built From Scratch",
+      "description": "🎯 Personal study plan + 1-1 essay feedback for $10 (normally $150) → https://bit.ly/4gd5DqE \n________________________________________________________________________\n🚀 IELTS VIP COURSE: 10% Off  → https://bit.ly/4qmK1gs \n________________________________________________________________________\n📘  IELTS Writing Structures Guide PDF → https://bit.ly/4i637oH \n________________________________________________________________________\n\n\nRami has never done IELTS writing before but wants Band 8 or 9.\n\nWatch as he writes a full Causes and Solutions essay step by step!\n\nYou'll learn how to:\n\n✅ Understand what causes and solutions questions want\n✅ Pick simple ideas that answer the question\n✅ Plan and write a clear 4-paragraph structure\n✅ Explain your ideas clearly without fancy words\n✅ Fix the small grammar mistakes that lower your score\n\n📑 Get your free essay structures PDF in the description!",
+      "summary": "Rami has never done IELTS writing before but wants Band 8 or 9. Watch as he writes a full Causes and Solutions essay step by step! ✅ Understand what causes and solutions questions want",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/x-_vHUzm3b4/default.jpg",
+        "medium": "https://i.ytimg.com/vi/x-_vHUzm3b4/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/x-_vHUzm3b4/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/x-_vHUzm3b4/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-08-14T04:00:10-07:00",
+      "durationSeconds": 2723,
+      "viewCount": 153762,
+      "likeCount": 3044,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Essay structure",
+        "Examiner feedback",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts writing task 2",
+        "writing task 2",
+        "ielts writing",
+        "general writing task 2",
+        "essay training ielts writing task 2",
+        "general training ielts writing task 2",
+        "ielts writing task 2 course",
+        "writing task 2 course",
+        "ielts writing course",
+        "ielts exam preparation guide",
+        "ielts essay writing preparation"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=x-_vHUzm3b4",
+      "embedUrl": "https://www.youtube.com/embed/x-_vHUzm3b4",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=x-_vHUzm3b4&hl=en",
+      "retrievedAt": "2026-11-28T12:46:05.225Z"
+    },
+    {
+      "id": "q_5jmvbwf-g",
+      "title": "How to Write a Perfect IELTS Writing Task 2 Essay",
+      "description": "🚀 IELTS VIP COURSE: 10% Off  → https://bit.ly/4h01BEa \n________________________________________________________________________\n📘 IELTS Writing Structures Guide PDF → https://bit.ly/4yEEPIk \n________________________________________________________________________\n🎯 Personal study plan + 1-1 essay feedback for $10 (normally $150) →  https://bit.ly/4w2zkAU\n\n\nWant to write a perfect IELTS Writing Task 2 essay? This step-by-step lesson shows you exactly what to do. From start to finish.\n\nYou will learn:\n\n✅ How to analyze any double question\n✅ How to plan and write a great introduction\n✅ How to build strong main body paragraphs\n✅ How to write a clear conclusion\n✅ How to proofread and fix mistakes\n\n\nWrite your own Band 7–9 essay along with the video using the free workbook!\n\n📑 Download your free workbook in the description!",
+      "summary": "Want to write a perfect IELTS Writing Task 2 essay? This step-by-step lesson shows you exactly what to do. From start to finish. ✅ How to analyze any double question ✅ How to plan and write a great introduction",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/q_5jmvbwf-g/default.jpg",
+        "medium": "https://i.ytimg.com/vi/q_5jmvbwf-g/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/q_5jmvbwf-g/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/q_5jmvbwf-g/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-07-28T04:00:16-07:00",
+      "durationSeconds": 810,
+      "viewCount": 94332,
+      "likeCount": 2470,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Essay structure",
+        "Examiner feedback",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts writing task 2",
+        "writing task 2",
+        "ielts writing",
+        "general writing task 2",
+        "essay training ielts writing task 2",
+        "general training ielts writing task 2",
+        "ielts writing task 2 course",
+        "writing task 2 course",
+        "ielts writing course",
+        "ielts exam preparation guide",
+        "ielts essay writing preparation"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=q_5jmvbwf-g",
+      "embedUrl": "https://www.youtube.com/embed/q_5jmvbwf-g",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=q_5jmvbwf-g&hl=en",
+      "retrievedAt": "2026-11-28T12:46:05.357Z"
+    },
+    {
+      "id": "N0RxRl9allI",
+      "title": "Get Band 9 After Using These Reading Strategies",
+      "description": "🚀 IELTS VIP COURSE: 10% Off  → https://bit.ly/4gZF8XM \n________________________________________________________________________\n📘  Complete IELTS Preparation Guide PDF → https://bit.ly/4wsFrin \n\n\nMost students follow reading tips that don't work, and that's why their score stays at Band 6.\n\nIn this video, you will learn what really helps you get Band 7, 8, or 9:\n\n✅ Why skimming and scanning are not enough\n✅ The 5 reading skills Band 9 students use\n✅ A simple strategy for matching headings questions\n✅ Why the reading test is really a vocabulary test\n✅ The right way to build your vocabulary",
+      "summary": "Most students follow reading tips that don't work, and that's why their score stays at Band 6. In this video, you will learn what really helps you get Band 7, 8, or 9: ✅ Why skimming and scanning are not enough",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/N0RxRl9allI/default.jpg",
+        "medium": "https://i.ytimg.com/vi/N0RxRl9allI/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/N0RxRl9allI/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/N0RxRl9allI/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-07-10T04:00:28-07:00",
+      "durationSeconds": 909,
+      "viewCount": 609701,
+      "likeCount": 14199,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Matching headings",
+        "Speed & vocabulary",
+        "Band 9 strategies",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts reading",
+        "ielts reading band 9",
+        "ielts reading tips",
+        "ielts reading strategies",
+        "ielts reading mistakes",
+        "ielts reading practice",
+        "ielts reading academic",
+        "ielts reading general training",
+        "ielts reading weaknesses",
+        "ielts band 9 reading",
+        "ielts reading question types"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=N0RxRl9allI",
+      "embedUrl": "https://www.youtube.com/embed/N0RxRl9allI",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=N0RxRl9allI&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.385Z"
+    },
+    {
+      "id": "h2uF03zKaCA",
+      "title": "Prepare for IELTS Writing in 1 Hour: Step-by-Step Course",
+      "description": "🚀 IELTS VIP COURSE: 10% Off  → https://bit.ly/4ouGY4P\n________________________________________________________________________\n🎯 Personal study plan + 1-1 essay feedback for $10 (normally $150) →  https://bit.ly/3QsaJqj\n________________________________________________________________________\n👉 Complete Essay Builder Workbook →  https://bit.ly/4vPQeCX\n\n\nWant to write a perfect IELTS Writing Task 2 essay? This step-by-step lesson shows you exactly what to do — from start to finish.\n\nYou will learn:\n\n✅ How to understand and analyze any question\n✅ How to plan and write a great introduction\n✅ How to build strong main body paragraphs\n✅ How to write a clear conclusion\n✅ How to proofread and fix mistakes\n\nYou'll also get a free workbook to practise every step!\n\n📑 Download your free workbook in the description!\n\n\nChapters:\n0:00 - Opening\n0:05:41 - Introduction\n0:35:27 - Main Body Paragraph\n1:",
+      "summary": "Want to write a perfect IELTS Writing Task 2 essay? This step-by-step lesson shows you exactly what to do — from start to finish. ✅ How to understand and analyze any question ✅ How to plan and write a great introduction",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/h2uF03zKaCA/default.jpg",
+        "medium": "https://i.ytimg.com/vi/h2uF03zKaCA/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/h2uF03zKaCA/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/h2uF03zKaCA/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-06-18T04:00:19-07:00",
+      "durationSeconds": 5090,
+      "viewCount": 283318,
+      "likeCount": 7812,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Examiner feedback",
+        "Study plan"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts writing task 2",
+        "writing task 2",
+        "ielts writing",
+        "general writing task 2",
+        "essay training ielts writing task 2",
+        "general training ielts writing task 2",
+        "ielts writing task 2 course",
+        "writing task 2 course",
+        "ielts writing course",
+        "ielts exam preparation guide",
+        "ielts essay writing preparation"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=h2uF03zKaCA",
+      "embedUrl": "https://www.youtube.com/embed/h2uF03zKaCA",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=h2uF03zKaCA&hl=en",
+      "retrievedAt": "2026-11-28T12:46:32.673Z"
+    },
+    {
+      "id": "AYw9Hlb2TOA",
+      "title": "IELTS Reading Practice Test 2026 With Answers | IELTS Academic Reading Practice Test 2026",
+      "description": "IELTS Reading Practice Test 2026 With Answers | 06.06.2026 | IELTS Academic Reading Practice Test\n\nWelcome to IELTS Academic Coach ! This full-length IELTS Reading Practice Test 2026 is designed for students preparing for the IELTS Academic exam. Practice real exam-style passages and questions to improve your reading speed, accuracy, and band score.\n\n✅ Test Date: 06 June, 2026\n✅ Includes: 3 reading passages + full set of answers\n✅ Format: Just like the real IELTS exam\n✅ Ideal for: Band 6 to Band 8 level students\n✅ Free and copyright-free practice test\n\n🔗 Practice more on our website: https://www.ieltsbykamal.com\n\n🔗 Academic Reading Practice Test 2026 : https://www.ieltsbykamal.com/p/ielts-academic-reading-practice-tests.html\n\n🔗 IELTS Academic Reading 2026: Complete Tips, Tricks & Strategies for Every Question Type (Band 8–9 Guide) : https://www.ieltsbykamal.com/2026/01/ultimate-bluepr",
+      "summary": "IELTS Reading Practice Test 2026 With Answers | 06.06.2026 | IELTS Academic Reading Practice Test Welcome to IELTS Academic Coach ! This full-length IELTS Reading Practice Test 2026 is designed for students preparing for the IELTS Academic exam. Practice real exam-style passages and questions to improve your reading speed, accuracy, and band score. ✅ Test Date: 06 June, 2026",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "Academic IELTS Coach",
+        "id": "UCma8KjLASIPWm_mtBy7Q4OA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/AYw9Hlb2TOA/default.jpg",
+        "medium": "https://i.ytimg.com/vi/AYw9Hlb2TOA/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/AYw9Hlb2TOA/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/AYw9Hlb2TOA/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-06-05T20:00:06-07:00",
+      "durationSeconds": 3654,
+      "viewCount": 1067,
+      "likeCount": 10,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Practice test",
+        "Speed & vocabulary"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts reading practice test 2026 with answers",
+        "ielts reading academic practice test",
+        "reading ielts practice test with answers",
+        "ielts reading practice test",
+        "ielts academic reading test",
+        "ielts reading test academic",
+        "reading ielts practice test with answers academic",
+        "ielts academic reading practice test 2026 with answers",
+        "academic reading ielts practice test with answers",
+        "reading academic ielts practice test",
+        "ielts reading 2026",
+        "ielts reading practice test 2026 with answers academic 7"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=AYw9Hlb2TOA",
+      "embedUrl": "https://www.youtube.com/embed/AYw9Hlb2TOA",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=AYw9Hlb2TOA&hl=en",
+      "retrievedAt": "2026-11-28T12:42:12.228Z"
+    },
+    {
+      "id": "zQ7SlOuHEHg",
+      "title": "How To Read SMARTER For Academic IELTS Band 9 By Asad Yaqub",
+      "description": "You may book your IELTS Exam easily in Pakistan via this link:\nhttps://affiliates-britishcouncil.org/?a=171&c=451&p=r&s1=&s3=youtube\nFor Further Details Please Call: \n+923350655099\n\nIn this video, expert IELTS trainer Asad Yaqub provides a comprehensive guide on how to master the Academic IELTS Reading module to achieve a Band 9 score.\n\nCore Reading Strategies:\nQuestion Classification: Asad divides questions into two categories:\nType A: Questions where answers appear in order within the passage (e.g., Sentence Completion, True/False/Not Given, Multiple Choice). These should be tackled first (1:13 - 1:51).\nType B: Questions requiring a broader understanding of the text, such as Which paragraph contains the following information? and List of Headings. These should be done last after you have gained familiarity with the text through Type A questions (1:51 - 4:07).\nTime Management: You have ",
+      "summary": "You may book your IELTS Exam easily in Pakistan via this link: For Further Details Please Call: In this video, expert IELTS trainer Asad Yaqub provides a comprehensive guide on how to master the Academic IELTS Reading module to achieve a Band 9 score.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": "UCOtm57EUdtsWqQY7xtfTUBA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/zQ7SlOuHEHg/default.jpg",
+        "medium": "https://i.ytimg.com/vi/zQ7SlOuHEHg/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/zQ7SlOuHEHg/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/zQ7SlOuHEHg/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-05-26T05:00:56-07:00",
+      "durationSeconds": 1142,
+      "viewCount": 4758,
+      "likeCount": 173,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Band 9 strategies",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTSReading",
+        "IELTSReadingTips",
+        "IELTSReadingPractice",
+        "IELTSReadingTest",
+        "IELTSReading2026",
+        "IELTSExam",
+        "IELTSPreparation",
+        "Band9Reading",
+        "IELTSBand9",
+        "ReadingStrategies",
+        "ReadingSkills",
+        "IELTSSuccess"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=zQ7SlOuHEHg",
+      "embedUrl": "https://www.youtube.com/embed/zQ7SlOuHEHg",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=zQ7SlOuHEHg&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.053Z"
+    },
+    {
+      "id": "8WTRuDwnXJg",
+      "title": "IELTS Full Mock Test 2026",
+      "description": "Welcome to our 2026 FREE IELTS mock test video with real questions and real timing! This is an immersive test preparation tool designed by our E2 experts to help you understand and practice your skills for each section of the test.\n\nBefore getting started, don't forget to download our free full mock test booklet, it is essential for you to practice as you watch the video: https://promo.e2language.com/ielts-full-mock-test-booklet-2026/\n\n\nTIMESTAMPS\n00:00 Intro\n00:33 Test Overview & Structure\n01:24 Speaking Section Overview\n02:11 Speaking Scoring Criteria Explained\n04:05 Speaking Tips (Avoid Common Mistakes)\n\n05:20 Speaking Part 1 – Questions\n10:35 Part 1 Sample Answers & Feedback\n24:42 Part 1 Final Score & Tips\n\n25:08 Speaking Part 2 – Long Turn Task\n28:39 Part 2 Sample Answer & Feedback\n32:27 Speaking Score So Far\n\n32:53 Speaking Part 3 – Discussion Questions\n38:44 Part 3 Sample Answers ",
+      "summary": "Welcome to our 2026 FREE IELTS mock test video with real questions and real timing! This is an immersive test preparation tool designed by our E2 experts to help you understand and practice your skills for each section of the test. 00:33 Test Overview & Structure 01:24 Speaking Section Overview",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "E2 IELTS",
+        "id": "UCglDIsg_Z9mE2oT9hsrbzFA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/8WTRuDwnXJg/default.jpg",
+        "medium": "https://i.ytimg.com/vi/8WTRuDwnXJg/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/8WTRuDwnXJg/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/8WTRuDwnXJg/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-04-13T07:00:19-07:00",
+      "durationSeconds": 14839,
+      "viewCount": 49761,
+      "likeCount": 1168,
+      "commentCount": null,
+      "category": "Practice Tests",
+      "subtopics": [
+        "Full mock test",
+        "Study plan"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ETS&amp;x%",
+        "ielts test",
+        "ielts practice test",
+        "ielts 2026",
+        "ielts exam"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=8WTRuDwnXJg",
+      "embedUrl": "https://www.youtube.com/embed/8WTRuDwnXJg",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=8WTRuDwnXJg&hl=en",
+      "retrievedAt": "2026-11-28T12:42:12.416Z"
+    },
+    {
+      "id": "M_NP2v7rV8Y",
+      "title": "IELTS Reading Band 9 in 4 Steps (Simpler Than You Think)",
+      "description": "🚀 VIP COURSE DISCOUNT: 10% Off VIP Course→ https://bit.ly/4qSvyI0\n__________________________________________________________________________________________\n🎯 Get your personal study plan + 1-1 feedback on your essay for $10 (normally $147)→ https://bit.ly/4pEowWi\n__________________________________________________________________________________________\n👉 Complete IELTS Reading Guide PDF→ https://bit.ly/4qW2sHR\n__________________________________________________________________________________________\n\nMany students do practice tests, but their IELTS Reading scores remain the same. \n\nWhy? They're missing four important steps.\n\nIn this video, you will learn the exact system that Band 8 and Band 9 students use to improve.\nYou'll discover:\n\n✅ How to master reading strategies.\n✅ The right way to use practice tests\n✅ How to find and fix your mistakes\n✅ Why rushing doesn't work.\n\n📘 Get the ",
+      "summary": "Many students do practice tests, but their IELTS Reading scores remain the same. Why? They're missing four important steps. In this video, you will learn the exact system that Band 8 and Band 9 students use to improve.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/M_NP2v7rV8Y/default.jpg",
+        "medium": "https://i.ytimg.com/vi/M_NP2v7rV8Y/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/M_NP2v7rV8Y/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/M_NP2v7rV8Y/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-01-16T04:00:52-08:00",
+      "durationSeconds": 925,
+      "viewCount": 171753,
+      "likeCount": 5977,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Examiner feedback",
+        "Band 9 strategies",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts reading",
+        "ielts reading band 9",
+        "ielts reading tips",
+        "ielts reading strategies",
+        "ielts reading mistakes",
+        "ielts reading practice",
+        "ielts reading academic",
+        "ielts reading general training",
+        "ielts reading weaknesses",
+        "ielts band 9 reading",
+        "ielts reading question types"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=M_NP2v7rV8Y",
+      "embedUrl": "https://www.youtube.com/embed/M_NP2v7rV8Y",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=M_NP2v7rV8Y&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.452Z"
+    },
+    {
+      "id": "4eJqU7U1R5w",
+      "title": "IELTS Speaking Part 2 | The Essential Guide",
+      "description": "🥇 IELTS Speaking Course: https://englishprotips.com/courses/speaking-course/\n\n💥 Start my IELTS Courses for FREE: https://englishprotips.com/\n\n00:00 IELTS Speaking Part 2\n00:14 Cue-Card\n00:31 How to use the one-minute preparation time\n01:42 Part 2 Model Answer\n04:19 Tips for Part 2\n07:17 Tricky Topics\n08:46 How to Practise Part 2\n\n❤️ Lesson PDF and Quizzes: https://englishprotips.com/lessons/ielts-speaking-part-2/",
+      "summary": "00:00 IELTS Speaking Part 2 00:31 How to use the one-minute preparation time 01:42 Part 2 Model Answer",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "English Pro Tips - IELTS Preparation",
+        "id": "UCrxPY6caaroRQXtt2sxOqhQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/4eJqU7U1R5w/default.jpg",
+        "medium": "https://i.ytimg.com/vi/4eJqU7U1R5w/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/4eJqU7U1R5w/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/4eJqU7U1R5w/maxresdefault.jpg"
+      },
+      "publishedAt": "2025-11-15T00:47:02-08:00",
+      "durationSeconds": 592,
+      "viewCount": 36489,
+      "likeCount": 1248,
+      "commentCount": null,
+      "category": "Speaking",
+      "subtopics": [
+        "Part 2 / cue card",
+        "Test format",
+        "Study plan"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "video",
+        "sharing",
+        "camera phone",
+        "video phone",
+        "free",
+        "upload"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=4eJqU7U1R5w",
+      "embedUrl": "https://www.youtube.com/embed/4eJqU7U1R5w",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=4eJqU7U1R5w&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.703Z"
+    },
+    {
+      "id": "1Uc4VRwGThE",
+      "title": "How Do I Get Band 9 in IELTS Reading?",
+      "description": "🚀 VIP COURSE DISCOUNT: 10% Off VIP Course- https://bit.ly/498EYcJ\n _________________________________________________________________________________________________\n👉 Complete IELTS Reading Guide PDF- https://bit.ly/3LKyOFU\n _________________________________________________________________________________________________\n👉 Matching Headings PDF- https://bit.ly/47DBgp6\n_________________________________________________________________________________________________\n\nMany IELTS students get lost using “one magic reading trick.” But real experts say each question needs its own strategy.\n\nIn this video, you’ll learn:\n\n✅ Why one strategy doesn’t fit all\n✅ The best way to answer Matching Headings and True/False/Not Given\n✅ Why skimming and scanning aren’t enough\n✅ Why strategy always beats speed\n\n📘 Download your FREE PDF with proven reading strategies that really work!",
+      "summary": "Many IELTS students get lost using “one magic reading trick.” But real experts say each question needs its own strategy. In this video, you’ll learn: ✅ Why one strategy doesn’t fit all",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/1Uc4VRwGThE/default.jpg",
+        "medium": "https://i.ytimg.com/vi/1Uc4VRwGThE/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/1Uc4VRwGThE/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/1Uc4VRwGThE/maxresdefault.jpg"
+      },
+      "publishedAt": "2025-10-31T05:00:03-07:00",
+      "durationSeconds": 1439,
+      "viewCount": 780253,
+      "likeCount": 22974,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Matching headings",
+        "Band 9 strategies",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts reading tips",
+        "ielts reading strategies",
+        "ielts reading test",
+        "how to improve ielts reading",
+        "ielts reading practice",
+        "true false not given ielts",
+        "matching headings ielts",
+        "skimming and scanning ielts",
+        "british council ielts",
+        "idp ielts reading",
+        "ielts reading tricks"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=1Uc4VRwGThE",
+      "embedUrl": "https://www.youtube.com/embed/1Uc4VRwGThE",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=1Uc4VRwGThE&hl=en",
+      "retrievedAt": "2026-11-28T12:46:33.387Z"
+    },
+    {
+      "id": "k_ucGw9cXDI",
+      "title": "Full IELTS Mock Test 2025: Practice & Answers for Every Section!",
+      "description": "Our Biggest EOFY Sale on Courses is on now!\nUse code EOFY26 for 25% off at: https://www.e2language.com/pages/promotions/eofy?utm_source=yt&utm_medium=vid&utm_campaign=yt-desc&utm_term=ielts \n\n---\n\nFull IELTS Mock Test 2025: Practice & Answers for Every Section! #ieltstestprep #ieltsmocktest #ielts2025 \n\nReady to take on the IELTS exam? In this video, we bring you a full IELTS practice test with answers that covers all four sections: Reading, Listening, Writing, and Speaking. \n\nInvest in yourself sale on now. \n\nUse Code INVEST20 today or visit:\nhttps://promo.e2language.com/invest-in-yourself/\n\n\nFollow along step-by-step and use the accompanying FREE PDF test booklet to track your progress. This complete mock test will help you prepare for the real exam and give you the confidence to aim for a high score.\n\nInvest in yourself sale on now. \n\nUse Code INVEST20 today or visit:\nhttps://promo.e2",
+      "summary": "Our Biggest EOFY Sale on Courses is on now! Full IELTS Mock Test 2025: Practice & Answers for Every Section! #ieltstestprep #ieltsmocktest #ielts2025 Ready to take on the IELTS exam? In this video, we bring you a full IELTS practice test with answers that covers all four sections: Reading, Listening, Writing, and Speaking.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "E2 IELTS",
+        "id": "UCglDIsg_Z9mE2oT9hsrbzFA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/k_ucGw9cXDI/default.jpg",
+        "medium": "https://i.ytimg.com/vi/k_ucGw9cXDI/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/k_ucGw9cXDI/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/k_ucGw9cXDI/maxresdefault.jpg"
+      },
+      "publishedAt": "2025-06-11T03:30:27-07:00",
+      "durationSeconds": 4341,
+      "viewCount": 95485,
+      "likeCount": 1658,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [],
+      "youtubeCategory": "Education",
+      "tags": [
+        "Full IELTS Mock Test 2025",
+        "Practice &amp; Answers for Every Section",
+        "Ielts Practice Test",
+        "Full Ielts Test With Answers",
+        "Ielts Mock Test",
+        "Ielts 2025 Practice Test",
+        "Complete Ielts Practice Test",
+        "Ielts Test Prep",
+        "Ielts Listening Practice",
+        "Ielts Writing Practice Test",
+        "Ielts Speaking Mock Test",
+        "Ielts Reading Practice Test"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=k_ucGw9cXDI",
+      "embedUrl": "https://www.youtube.com/embed/k_ucGw9cXDI",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=k_ucGw9cXDI&hl=en",
+      "retrievedAt": "2026-11-28T12:42:12.205Z"
+    },
+    {
+      "id": "u0BuspOplJw",
+      "title": "Speaking Part 2 Tips for IELTS Speaking  | TakeIELTS Preparation",
+      "description": "Want to master IELTS Speaking Part 2? Learn what to expect from the IELTS Speaking test, including formats, timings and common mistakes to avoid. \n\nYou’ll also get IELTS Speaking tips and resources to help you prepare, like example questions, mistakes to avoid and a practice test. \n\nResources:\n\n🌟 Get access to the best IELTS preparation tools – all in one place! Join IELTS Ready Member now: https://takeielts.britishcouncil.org/prepare/ielts-ready?utm_source=youtube&utm_medium=video&utm_campaign=exams-alla-ielts-global-youtube-prep-series-playlist&utm_content=speaking-tips-24-april-2025&utm_term=global\n\n📝 Ready to book your IELTS test? Book your test with the British Council and receive 40 free practice tests with IELTS Ready Premium. Book now and get instant access to your free IELTS practice tests: \nhttps://ieltsregistration.britishcouncil.org/?utm_source=youtube&utm_medium=video&utm_",
+      "summary": "Want to master IELTS Speaking Part 2? Learn what to expect from the IELTS Speaking test, including formats, timings and common mistakes to avoid. You’ll also get IELTS Speaking tips and resources to help you prepare, like example questions, mistakes to avoid and a practice test. 📝 Ready to book your IELTS test? Book your test with the British Council and receive 40 free practice tests with IELTS Ready Premium. Bo…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "TakeIELTS Official",
+        "id": "UCiooIcx7Slmuczo6HkaE41g"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/u0BuspOplJw/default.jpg",
+        "medium": "https://i.ytimg.com/vi/u0BuspOplJw/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/u0BuspOplJw/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/u0BuspOplJw/maxresdefault.jpg"
+      },
+      "publishedAt": "2025-04-24T00:20:05-07:00",
+      "durationSeconds": 612,
+      "viewCount": 29488,
+      "likeCount": 732,
+      "commentCount": null,
+      "category": "Speaking",
+      "subtopics": [
+        "Part 2 / cue card",
+        "Study plan"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "video",
+        "sharing",
+        "camera phone",
+        "video phone",
+        "free",
+        "upload"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=u0BuspOplJw",
+      "embedUrl": "https://www.youtube.com/embed/u0BuspOplJw",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=u0BuspOplJw&hl=en",
+      "retrievedAt": "2026-11-28T12:42:12.278Z"
+    },
+    {
+      "id": "aIqBxtrUodQ",
+      "title": "The ONLY IELTS Writing Task 2 Strategy You Need in 2027",
+      "description": "🚀 10% Off VIP Course- https://bit.ly/4dMMQmw\n_________________________________________________________\n👉🏻 Join my free 5-Day Writing Challenge for more IELTS Writing Task 2 strategies: https://bit.ly/484qBop\n_________________________________________________________\n\nIELTS Writing Task 2 is the second part of the writing test, where you are presented with a point of view, argument, or problem and asked to write an essay in response. Your essay should be in a formal style, at least 250 words, and you should aim to complete it in under 40 minutes.\n\nIn this video, you will learn a simple strategy that helped one of our students improve her score from Band 6.5 to Band 8. By fixing basic mistakes and focusing on planning, writing, and checking, she wrote essays that examiners look for. We’ll show you her first essay, the changes she made, and the final essay that scored Band 8.\n\nI've also a",
+      "summary": "IELTS Writing Task 2 is the second part of the writing test, where you are presented with a point of view, argument, or problem and asked to write an essay in response. Your essay should be in a formal style, at least 250 words, and you should aim to complete it in under 40 minutes. In this video, you will learn a simple strategy that helped one of our students improve her score from Band 6.5 to Band 8. By fixing…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/aIqBxtrUodQ/default.jpg",
+        "medium": "https://i.ytimg.com/vi/aIqBxtrUodQ/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/aIqBxtrUodQ/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/aIqBxtrUodQ/maxresdefault.jpg"
+      },
+      "publishedAt": "2025-01-10T03:46:59-08:00",
+      "durationSeconds": 2477,
+      "viewCount": 625532,
+      "likeCount": 17257,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Vocabulary"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=aIqBxtrUodQ",
+      "embedUrl": "https://www.youtube.com/embed/aIqBxtrUodQ",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=aIqBxtrUodQ&hl=en",
+      "retrievedAt": "2026-11-28T12:46:06.036Z"
+    },
+    {
+      "id": "wzdG66VK75c",
+      "title": "IELTS Writing Task 2: Complete 6-Hour Course [+ Free Task 2 PDF]",
+      "description": "🚀 VIP COURSE DISCOUNT: 10% Off VIP Course- https://bit.ly/4sm0ktN\n_________________________________________________________________________________________________\n👉🏻 FREE Complete IELTS Writing Tips Workbook PDF - https://bit.ly/3OTAzTt \n\n_________________________________________________________________________________________________\n\nUnlock 12 years of IELTS Writing Task 2 knowledge in just 6 hours!\n\nIt will show you step-by-step strategies on how to answer any Task 2 questions.\nThis video is full of tips to help you improve fast, master essay structures, and boost your band score.\n\nYou will learn how to write clear introductions, come up with Band 9 ideas, and use advanced words easily.\n\nWe’ll cover opinion, problem-solution, and discussion essays, with a test demo to guide you step by step.\n\nWhether you're aiming for a Band 8 or 9, this is your ultimate guide to success. Start yo",
+      "summary": "Unlock 12 years of IELTS Writing Task 2 knowledge in just 6 hours! It will show you step-by-step strategies on how to answer any Task 2 questions. This video is full of tips to help you improve fast, master essay structures, and boost your band score.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/wzdG66VK75c/default.jpg",
+        "medium": "https://i.ytimg.com/vi/wzdG66VK75c/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/wzdG66VK75c/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/wzdG66VK75c/maxresdefault.jpg"
+      },
+      "publishedAt": "2024-12-06T03:46:46-08:00",
+      "durationSeconds": 22143,
+      "viewCount": 1064845,
+      "likeCount": 29778,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=wzdG66VK75c",
+      "embedUrl": "https://www.youtube.com/embed/wzdG66VK75c",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=wzdG66VK75c&hl=en",
+      "retrievedAt": "2026-11-28T12:46:05.485Z"
+    },
+    {
+      "id": "9DTyINOeY-Y",
+      "title": "How Do I Get A Band 9 in IELTS Speaking?",
+      "description": "🚀 VIP COURSE DISCOUNT 🚀 \n\n10% Off VIP Course - https://bit.ly/4uIGWsQ\n\n_________________________________________________________________________________________________\n\n👇 FREE IELTS SPEAKING COURSE 👇 \n\nIELTS Speaking Challenge- https://bit.ly/4sgSl19\n _________________________________________________________________________________________________\n\nThis video will help you understand how to get a Band 9 in the IELTS Speaking test.\n\nYou’ll learn the main differences between Band 5-6 and Band 7-9 students and find out common mistakes.\n\nYou'll also get simple strategies to improve your score.\n\nWatch now and learn how to achieve your dream score!",
+      "summary": "FREE IELTS SPEAKING COURSE 👇 This video will help you understand how to get a Band 9 in the IELTS Speaking test. You’ll learn the main differences between Band 5-6 and Band 7-9 students and find out common mistakes.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/9DTyINOeY-Y/default.jpg",
+        "medium": "https://i.ytimg.com/vi/9DTyINOeY-Y/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/9DTyINOeY-Y/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/9DTyINOeY-Y/maxresdefault.jpg"
+      },
+      "publishedAt": "2024-11-01T04:49:47-07:00",
+      "durationSeconds": 1308,
+      "viewCount": 2851211,
+      "likeCount": 83956,
+      "commentCount": null,
+      "category": "Speaking",
+      "subtopics": [
+        "Band 9 sample",
+        "Band 9 strategies"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts speaking",
+        "ielts speaking band 9",
+        "IELTS Speaking Part 1",
+        "IELTS Speaking Part 2",
+        "IELTS Speaking Part 3"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=9DTyINOeY-Y",
+      "embedUrl": "https://www.youtube.com/embed/9DTyINOeY-Y",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=9DTyINOeY-Y&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.251Z"
+    },
+    {
+      "id": "H7ZEWMYKnrI",
+      "title": "This IELTS Speaking Part 2 Strategy ACTUALLY Works",
+      "description": "Here's how you can answer even the trickiest IELTS Speaking Part 2 questions and get a Band 9 (including insider tips from a former examiner).\n\n⭐️ IELTS SPEAKING LIBRARY\n40+ most challenging IELTS Speaking Topics with sample answers and useful vocabulary https://bit.ly/library-272\n\n🚀 FASTRACK IELTS COURSES\nPrepare for your exam in less time and achieve a higher score https://bit.ly/ftielts-272\n\n⤵️ DOWNLOAD\nRecent IELTS Writing & Speaking topics on Telegram: https://t.me/IELTSFasTrack/23\n\n👀 MORE VIDEOS\nChallenging IELTS Speaking Topics & Sample Answers\nhttps://youtu.be/R1s0MvwMpKM\nBest IELTS Speaking Connecting Words\nhttps://youtu.be/6ndSYWzK95U\nToughest IELTS Speaking Questions\nhttps://youtu.be/qLoeoHqWfKs\n\n🕒 TIMESTAMPS\n00:00 IELTS Speaking\n00:38 Topic \n05:04 Opening\n05:58 Background\n07:06 What the complaint was\n08:02 Who was the complaint to\n08:44 Result\n09:10 Feelings\n10:12 Examiner",
+      "summary": "Here's how you can answer even the trickiest IELTS Speaking Part 2 questions and get a Band 9 (including insider tips from a former examiner). ⭐️ IELTS SPEAKING LIBRARY 🚀 FASTRACK IELTS COURSES",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "Fastrack IELTS",
+        "id": "UCRA4UOCBRgv2w9b59pDMyvQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/H7ZEWMYKnrI/default.jpg",
+        "medium": "https://i.ytimg.com/vi/H7ZEWMYKnrI/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/H7ZEWMYKnrI/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/H7ZEWMYKnrI/maxresdefault.jpg"
+      },
+      "publishedAt": "2024-08-06T02:00:23-07:00",
+      "durationSeconds": 1086,
+      "viewCount": 58145,
+      "likeCount": 1281,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Band 9 strategies",
+        "Vocabulary"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts",
+        "ielts exam",
+        "ielts test",
+        "ielts exam preparation",
+        "ielts preparation",
+        "how to prepare for ielts",
+        "ielts tips",
+        "ielts writing",
+        "ielts writing academic",
+        "Fastrack education",
+        "fastrack ielts",
+        "fastrack asiya"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=H7ZEWMYKnrI",
+      "embedUrl": "https://www.youtube.com/embed/H7ZEWMYKnrI",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=H7ZEWMYKnrI&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.495Z"
+    },
+    {
+      "id": "-rh-XeX86fs",
+      "title": "IELTS Speaking test band score 9",
+      "description": "Note: Both of them are examiners and we recorded this video under the exam conditions to show you what a band 9 looks like in the IELTS Speaking Test.\n\n\nYou can book an online mock test of speaking with our academy by visiting our website:\nwww.rossielts.com \n\nThe fee for the online mock test of speaking along with feedback and the recorded file of the test is 28$.\n\n#IELTSSpeakingband9 #ieltsspeakingtest",
+      "summary": "Note: Both of them are examiners and we recorded this video under the exam conditions to show you what a band 9 looks like in the IELTS Speaking Test. You can book an online mock test of speaking with our academy by visiting our website: The fee for the online mock test of speaking along with feedback and the recorded file of the test is 28$.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "Ross IELTS Academy",
+        "id": "UC2bakveoV-5Cp0adALaAHrQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/-rh-XeX86fs/default.jpg",
+        "medium": "https://i.ytimg.com/vi/-rh-XeX86fs/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/-rh-XeX86fs/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/-rh-XeX86fs/maxresdefault.jpg"
+      },
+      "publishedAt": "2024-07-26T00:30:00-07:00",
+      "durationSeconds": 729,
+      "viewCount": 230885,
+      "likeCount": 4963,
+      "commentCount": null,
+      "category": "Speaking",
+      "subtopics": [
+        "Band 9 sample",
+        "Mock interview",
+        "Band 9 strategies"
+      ],
+      "youtubeCategory": "People & Blogs",
+      "tags": [
+        "IELTS Speaking Test",
+        "Mock Test of Speaking",
+        "Speaking",
+        "IELTS Speaking",
+        "IELTS Speaking band 9",
+        "IELTS Listening",
+        "IELTS fluency",
+        "IELTS Grammar for Speaking",
+        "English",
+        "Daily english",
+        "essential english",
+        "Ross IELTS Speaking"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=-rh-XeX86fs",
+      "embedUrl": "https://www.youtube.com/embed/-rh-XeX86fs",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=-rh-XeX86fs&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.729Z"
+    },
+    {
+      "id": "G8Y2liwGRl8",
+      "title": "IELTS Reading Tips + Tricks: Ultimate Guide 2027",
+      "description": "🚀 10% Off VIP Course- https://bit.ly/4jLYZYH \n_________________________________________________________________________________________________\n\n👉🏻 3 DAY READING CHALLENGE - https://bit.ly/4dRA5Hl  _________________________________________________________________________________________________\n\nIn this video, I analyse the 4 most popular IELTS Reading tips and tricks so you don't have to. \n\nWe examine why you need a strategy for each of the 11 IELTS reading question types and why having 1 strategy for all IELTS reading questions is a bad idea. \n\nWe also show you how to answer True, False, and Not Given Questions before showing you everything you need to know about skimming and scanning.",
+      "summary": "In this video, I analyse the 4 most popular IELTS Reading tips and tricks so you don't have to. We examine why you need a strategy for each of the 11 IELTS reading question types and why having 1 strategy for all IELTS reading questions is a bad idea. We also show you how to answer True, False, and Not Given Questions before showing you everything you need to know about skimming and scanning.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/G8Y2liwGRl8/default.jpg",
+        "medium": "https://i.ytimg.com/vi/G8Y2liwGRl8/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/G8Y2liwGRl8/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/G8Y2liwGRl8/maxresdefault.jpg"
+      },
+      "publishedAt": "2024-01-02T04:26:59-08:00",
+      "durationSeconds": 880,
+      "viewCount": 1645784,
+      "likeCount": 36012,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "ielts reading",
+        "ielts reading test",
+        "ielts reading tips and tricks",
+        "ielts reading tips",
+        "ielts reading strategy",
+        "ielts reading true false not given tips"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=G8Y2liwGRl8",
+      "embedUrl": "https://www.youtube.com/embed/G8Y2liwGRl8",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=G8Y2liwGRl8&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.852Z"
+    },
+    {
+      "id": "v4xWA1gPJDY",
+      "title": "Band 9 IELTS Reading TRUE - FALSE - NOT GIVEN",
+      "description": "👉 Download our free IELTS study plan in PDF: https://bit.ly/study-plan-235\n\n🚀 FASTRACK IELTS COURSES Prepare for your exam in less time and achieve a higher score https://bit.ly/ftielts-235\n\n🔗 USEFUL LINKS \nIELTS Official – Answer Format – https://youtu.be/-wLMluG3TcU\nSource: Cambridge English Practice Tests 18. These tests are just like the real exams. I recommend using them for your practice.\n\n👀 MORE VIDEOS\nToughest IELTS Reading Questions: Matching Headings\nhttps://youtu.be/DWmo6nbhP0M\n10 common IELTS Reading mistakes that can ruin your score\nhttps://youtu.be/OdHuufxqwfI\nIELTS Reading | Proven techniques to read faster\nhttps://youtu.be/ojvgT62XtpY\n\n🕒 TIMESTAMPS \n00:00 IELTS Reading tips\n00:38 True-False-Not Given Yes-No-Not Given\n00:55 Tip 1\n02:00 Tip 2\n02:42 Tip 3\n04:03 Sample task 1\n06:22 Tip 4\n07:32 Sample task 1 continuation\n11:47 True-False examples\n13:45 Sample task 2\n16:44",
+      "summary": "Source: Cambridge English Practice Tests 18. These tests are just like the real exams. I recommend using them for your practice. Toughest IELTS Reading Questions: Matching Headings 10 common IELTS Reading mistakes that can ruin your score",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "Fastrack IELTS",
+        "id": "UCRA4UOCBRgv2w9b59pDMyvQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/v4xWA1gPJDY/default.jpg",
+        "medium": "https://i.ytimg.com/vi/v4xWA1gPJDY/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/v4xWA1gPJDY/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/v4xWA1gPJDY/maxresdefault.jpg"
+      },
+      "publishedAt": "2023-10-03T02:00:42-07:00",
+      "durationSeconds": 1271,
+      "viewCount": 198345,
+      "likeCount": 5674,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "True / False / Not Given",
+        "Matching headings",
+        "Practice test",
+        "Band 9 strategies"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts",
+        "ielts exam",
+        "ielts test",
+        "ielts exam preparation",
+        "ielts preparation",
+        "how to prepare for ielts",
+        "ielts tips",
+        "ielts writing",
+        "ielts writing academic",
+        "Fastrack education",
+        "fastrack ielts",
+        "fastrack asiya"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=v4xWA1gPJDY",
+      "embedUrl": "https://www.youtube.com/embed/v4xWA1gPJDY",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=v4xWA1gPJDY&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.884Z"
+    },
+    {
+      "id": "OtmUQwPVLko",
+      "title": "The ONLY IELTS Reading Course You Need 2027",
+      "description": "🚀 10% Off VIP Course- https://bit.ly/4bGIZWQ \n_______________________________________________________\n👉🏻 Free Reading Course- https://bit.ly/4lZf6o5 \n_______________________________________________________ \n📝 Practice Test Download- https://bit.ly/4bZAe9d\n_______________________________________________________________________________________________________________\n\nImprove your score with these proven IELTS Reading strategies and tips!\n\nIn this comprehensive guide, we share:\n\nUnderstanding the Test Format: Learn what Band 9 students know about the IELTS test format that sets them apart.\n\nMastering 40/40: Get the tips and tricks Band 9 students use to achieve a perfect score in the reading section.\n\nOvercoming Weaknesses: Learn a strategy our Band 9 students used to recognize weaknesses and turn them into strengths.\n\nVIP Strategies: Get step-by-step instructions for 'True/False/Not G",
+      "summary": "Improve your score with these proven IELTS Reading strategies and tips! In this comprehensive guide, we share: Understanding the Test Format: Learn what Band 9 students know about the IELTS test format that sets them apart.",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/OtmUQwPVLko/default.jpg",
+        "medium": "https://i.ytimg.com/vi/OtmUQwPVLko/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/OtmUQwPVLko/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/OtmUQwPVLko/maxresdefault.jpg"
+      },
+      "publishedAt": "2023-07-22T01:08:56-07:00",
+      "durationSeconds": 7166,
+      "viewCount": 2617094,
+      "likeCount": 69097,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [
+        "Practice test",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts reading tips and tricks",
+        "ielts advantage",
+        "ielts exam",
+        "ielts advantage reading strategies",
+        "multiple choice ielts reading",
+        "ielts reading tips and tricks academic",
+        "ielts reading practice",
+        "ielts reading test general training",
+        "ielts reading true false not given tips",
+        "ielts tips for reading",
+        "how to improve ielts reading",
+        "ielts reading practice test 2023 with answers"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=OtmUQwPVLko",
+      "embedUrl": "https://www.youtube.com/embed/OtmUQwPVLko",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=OtmUQwPVLko&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.841Z"
+    },
+    {
+      "id": "q7xCHfDRdug",
+      "title": "The ONLY IELTS Listening Course You Need [+ Free Listening PDF]",
+      "description": "🚀 VIP Course - https://bit.ly/4uLJ575\n\n_________________________________________________________________________________________________\n\n👉🏻 Complete IELTS Listening Strategy Guide + Tips - https://bit.ly/3T0vta0\n\n_________________________________________________________________________________________________\n\nWelcome to the Ultimate Guide: IELTS Listening Tips! 🌟 In this comprehensive video, we're going to uncover the secrets of achieving a Band 9 score in the IELTS Listening Test. If you're looking to improve your listening skills and get closer to that perfect score, you've come to the right place!\n\nWhat you'll learn in this video:\n\n🎯 Things About Test Format Only Band 9 Students Know - Get an insider's perspective on the IELTS Listening Test format that only those who've mastered it can share.\n\n🎯 Expert Tips - Learn the best tips and tricks to sharpen your listening abilities ",
+      "summary": "Welcome to the Ultimate Guide: IELTS Listening Tips! 🌟 In this comprehensive video, we're going to uncover the secrets of achieving a Band 9 score in the IELTS Listening Test. If you're looking to improve your listening skills and get closer to that perfect score, you've come to the right place! What you'll learn in this video: 🎯 Things About Test Format Only Band 9 Students Know - Get an insider's perspective o…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/q7xCHfDRdug/default.jpg",
+        "medium": "https://i.ytimg.com/vi/q7xCHfDRdug/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/q7xCHfDRdug/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/q7xCHfDRdug/maxresdefault.jpg"
+      },
+      "publishedAt": "2023-04-18T03:00:09-07:00",
+      "durationSeconds": 7679,
+      "viewCount": 5271193,
+      "likeCount": 160249,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [
+        "Band 9 strategies",
+        "Test format"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts listening",
+        "ielts listening test",
+        "ielts listening practice test 2022 with answers",
+        "ielts listening tips and tricks",
+        "ielts listening practice",
+        "ielts listening strategies",
+        "ielts listening practice test 2023 with answers",
+        "ielts listening mock test"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=q7xCHfDRdug",
+      "embedUrl": "https://www.youtube.com/embed/q7xCHfDRdug",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=q7xCHfDRdug&hl=en",
+      "retrievedAt": "2026-11-28T12:46:33.327Z"
+    },
+    {
+      "id": "o2EkKh8-Z2c",
+      "title": "IELTS Speaking Band 9 Assessment Strategy",
+      "description": "IELTS band 9 interview example with a candidate from New Delhi, India. Check out our world-class IELTS preparation website at www.aehelp.com/full-course/ use the code CHANGE9 for a 10% discount. Send your MP3 Speaking Part 2 for a free score estimate to speaking@aehelp.com \n\nThis video gives unique practice and strategy with subtitles with a native English-speaking examiner. Part 1 topic is about towns and cities, Part 2 is about a person that has made a positive change in the world and part 3 is about learning about important people. In this lesson, the focus is on achieving a band 9 perfect score.\n \nThis video playlist teaches important strategies for IELTS speaking interviews to score over band 7, and even 9. This video is a part of a series that instructs the steps necessary to achieve a high score, between 7 to 9, on the IELTS speaking section questions. These classes will teach you",
+      "summary": "This video gives unique practice and strategy with subtitles with a native English-speaking examiner. Part 1 topic is about towns and cities, Part 2 is about a person that has made a positive change in the world and part 3 is about learning about important people. In this lesson, the focus is on achieving a band 9 perfect score. This video playlist teaches important strategies for IELTS speaking interviews to scor…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "AcademicEnglishHelp",
+        "id": "UCQ3A7Dnyz1_Fxaa5BCzAPMA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/o2EkKh8-Z2c/default.jpg",
+        "medium": "https://i.ytimg.com/vi/o2EkKh8-Z2c/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/o2EkKh8-Z2c/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/o2EkKh8-Z2c/maxresdefault.jpg"
+      },
+      "publishedAt": "2022-12-24T04:00:34-08:00",
+      "durationSeconds": 780,
+      "viewCount": 239316,
+      "likeCount": 4789,
+      "commentCount": null,
+      "category": "Speaking",
+      "subtopics": [
+        "Part 2 / cue card",
+        "Part 3",
+        "Band 9 sample",
+        "Mock interview"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "speaking",
+        "speaking analysis",
+        "India",
+        "New Delhi",
+        "practice",
+        "IELTS speaking",
+        "help",
+        "band 9",
+        "section",
+        "examiner",
+        "candidate"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=o2EkKh8-Z2c",
+      "embedUrl": "https://www.youtube.com/embed/o2EkKh8-Z2c",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=o2EkKh8-Z2c&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.666Z"
+    },
+    {
+      "id": "yvt8RzGNhBc",
+      "title": "Understand IELTS Writing Task 2 in 5 Minutes",
+      "description": "🚀 VIP Course - https://bit.ly/4uUhfFQ\n\n_____________________________________________________________________________________________________________\n\n👉🏻 IELTS Writing Essay Builder: https://bit.ly/4rVISeB   \n_____________________________________________________________________________________________________________\n\n👇🏼 FREE RESOURCES 👇🏼\n\nIELTS Writing Task 2: https://www.ieltsadvantage.com/writing-task-2/?utm_source=youtube&utm_medium=organic&utm_campaign=understand_ielts_writing_task_2_in_5_minutes&utm_content=yt_video_comment&utm_term=24052022   \n\nIELTS Speaking: https://www.ieltsadvantage.com/speaking/?utm_source=youtube&utm_medium=organic&utm_campaign=understand_ielts_writing_task_2_in_5_minutes&utm_content=yt_video_comment&utm_term=24052022   \n\nIELTS Reading: https://www.ieltsadvantage.com/reading/?utm_source=youtube&utm_medium=organic&utm_campaign=understand_ielts_writing_t",
+      "summary": "In today's new video I explain IELTS Writing Task 2 on 1 piece of paper! Join the IELTS Advantage community! Facebook: facebook.com/IELTSAdvantage",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "IELTS Advantage",
+        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/yvt8RzGNhBc/default.jpg",
+        "medium": "https://i.ytimg.com/vi/yvt8RzGNhBc/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/yvt8RzGNhBc/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/yvt8RzGNhBc/maxresdefault.jpg"
+      },
+      "publishedAt": "2022-05-24T02:00:33-07:00",
+      "durationSeconds": 353,
+      "viewCount": 1786433,
+      "likeCount": 31672,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=yvt8RzGNhBc",
+      "embedUrl": "https://www.youtube.com/embed/yvt8RzGNhBc",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=yvt8RzGNhBc&hl=en",
+      "retrievedAt": "2026-11-28T12:46:32.623Z"
+    },
+    {
+      "id": "KadZ3KYzM0I",
+      "title": "15 Reading Tips for IELTS Academic & IELTS General",
+      "description": "In this video you will learn 15 reading tips for IELTS Academic & IELTS General. Watch this video if you're aiming to increase your IELTS Reading band score, or are interested in learning some IELTS Reading tips and tricks.\n\n📚 Want more free practice? Start a 14 day free trial today.\nIELTS General: https://bit.ly/49NC2zo\nIELTS Academic: https://bit.ly/3V2P1sF\n\n🎧 Tune into our podcast: https://anchor.fm/e2everydayenglish\n\nNeed some expert advice on how to make the most out of E2? Book a Success Consultation here: https://calendly.com/e2success/e2-success-consultation\n\nIntroduction 00:00\nTip 1: Understand the 11 different question types 00:40\nTip 2: The question follows the same order as the text 02:21\nTip 3: Speed read the text before starting on the questions 03:22\nTip 4: Use key words in the question to help relocate relevant section of the text 04:22\nTip 5: Look for the key word then",
+      "summary": "In this video you will learn 15 reading tips for IELTS Academic & IELTS General. Watch this video if you're aiming to increase your IELTS Reading band score, or are interested in learning some IELTS Reading tips and tricks. 📚 Want more free practice? Start a 14 day free trial today. Tip 1: Understand the 11 different question types 00:40",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "E2 IELTS",
+        "id": "UCglDIsg_Z9mE2oT9hsrbzFA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/KadZ3KYzM0I/default.jpg",
+        "medium": "https://i.ytimg.com/vi/KadZ3KYzM0I/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/KadZ3KYzM0I/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/KadZ3KYzM0I/maxresdefault.jpg"
+      },
+      "publishedAt": "2022-05-11T03:00:14-07:00",
+      "durationSeconds": 929,
+      "viewCount": 2025405,
+      "likeCount": 43810,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [],
+      "youtubeCategory": "Education",
+      "tags": [
+        "ielts",
+        "ielts listening",
+        "ielts speaking",
+        "ielts writing",
+        "ielts academic",
+        "ielts general",
+        "E2",
+        "E2 IELTS",
+        "e2 ielts",
+        "15 tips",
+        "reading tips for ielts academic",
+        "15 reading tips"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=KadZ3KYzM0I",
+      "embedUrl": "https://www.youtube.com/embed/KadZ3KYzM0I",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=KadZ3KYzM0I&hl=en",
+      "retrievedAt": "2026-11-28T12:42:10.967Z"
+    },
+    {
+      "id": "Fr042rUP9HA",
+      "title": "IELTS Speaking Part 2 | 5 Tips to help you succeed",
+      "description": "💥 Start your IELTS preparation for FREE: https://englishprotips.com/\n🔥 Full access to all my IELTS preparation courses: https://englishprotips.com/plans/\n\n👉 👉 Get the IELTS Part 2 Questions PDF: https://englishprotips.com/part-2-pdf/\n\nFive of my favourite tips for part 2 of the IELTS speaking test to help you get band 7, band 8 or even band 9 😁\n\n00:00 Introduction\n00:38 Tip 1: How to take notes\n05:36 Tip 2: What to talk about\n15:16 Tip 3: What to do if you run out of things to say\n16:51 Tip 4: How long to talk for\n18:03 Tip 5: How to practise part 2\n\n____________________________\n\nSUPPORT ENGLISH PRO TIPS\n⭐ Become a member and get perks: https://englishprotips.com/plans/\n\n\n\n» WANT TO SCORE 7+ IN THE IELTS TEST? «\nCheck out my courses:\n🌟 Task 2 Writing Course: https://englishprotips.com/courses/ielts-task-2-writing-course/\n🌟 IELTS Listening Course: https://englishprotips.com/courses",
+      "summary": "Five of my favourite tips for part 2 of the IELTS speaking test to help you get band 7, band 8 or even band 9 😁 00:38 Tip 1: How to take notes 05:36 Tip 2: What to talk about",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "English Pro Tips - IELTS Preparation",
+        "id": "UCrxPY6caaroRQXtt2sxOqhQ"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/Fr042rUP9HA/default.jpg",
+        "medium": "https://i.ytimg.com/vi/Fr042rUP9HA/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/Fr042rUP9HA/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/Fr042rUP9HA/maxresdefault.jpg"
+      },
+      "publishedAt": "2021-07-17T02:44:13-07:00",
+      "durationSeconds": 1236,
+      "viewCount": 85678,
+      "likeCount": 2651,
+      "commentCount": null,
+      "category": "Speaking",
+      "subtopics": [
+        "Part 2 / cue card",
+        "Band 9 sample",
+        "Band 9 strategies",
+        "Study plan"
+      ],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS Part 2",
+        "IELTS Speaking Part 2",
+        "IELTS Speaking Test",
+        "How to do IELTS part 2",
+        "Part 2 of IELTS",
+        "Part 2 of IELTS Speaking",
+        "IELTS Part 2 Tips",
+        "IELTS Tips",
+        "IELTS Part 2 strategy",
+        "E2 IELTS Part 2"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=Fr042rUP9HA",
+      "embedUrl": "https://www.youtube.com/embed/Fr042rUP9HA",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=Fr042rUP9HA&hl=en",
+      "retrievedAt": "2026-11-28T12:42:11.648Z"
+    }
+  ]
+}

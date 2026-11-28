@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink font-sans text-slate-200 antialiased;
+  margin: 0;
+  min-width: 320px;
+}
+
+.app-bg {
+  background-image:
+    radial-gradient(900px 500px at 15% -10%, rgba(52, 211, 177, 0.13), transparent 65%),
+    radial-gradient(800px 480px at 85% 5%, rgba(96, 165, 250, 0.12), transparent 65%),
+    linear-gradient(180deg, #070d18 0%, #080f1d 55%, #070d18 100%);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  border-radius: 0.75rem;
+  background: #34d3b1;
+  padding: 0.5rem 1rem;
+  color: #070d18;
+  font-weight: 700;
+}
+
+::selection {
+  background: rgba(52, 211, 177, 0.3);
+  color: white;
+}
+
+*:focus-visible {
+  outline: 2px solid #34d3b1;
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070d18;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid #070d18;
+  border-radius: 999px;
+  background: #243449;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
