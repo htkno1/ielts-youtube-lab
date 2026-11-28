@@ -18,6 +18,19 @@ const apiKey = process.env.YOUTUBE_API_KEY?.trim() || ''
 const maxNew = Math.max(0, Number(process.env.MAX_VIDEOS_PER_RUN ?? 10))
 const known = new Set(dataset.videos.map((video) => video.id))
 
+function decodeEntities(text) {
+  return text
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+}
+
+function normalizeTitle(title) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+}
+
 async function discoverWithApi() {
   const queries = [
     'IELTS writing task 2 lesson',
@@ -26,11 +39,11 @@ async function discoverWithApi() {
     'IELTS speaking part 2',
     'IELTS full mock test'
   ]
-  const ids = []
+  const candidates = []
   for (const query of queries) {
     try {
       const url = new URL('https://www.googleapis.com/youtube/v3/search')
-      url.searchParams.set('part', 'id')
+      url.searchParams.set('part', 'id,snippet')
       url.searchParams.set('type', 'video')
       url.searchParams.set('order', 'date')
       url.searchParams.set('maxResults', '10')
@@ -42,12 +55,16 @@ async function discoverWithApi() {
         continue
       }
       const body = await response.json()
-      for (const item of body.items ?? []) if (item.id?.videoId) ids.push(item.id.videoId)
+      for (const item of body.items ?? []) {
+        if (item.id?.videoId) {
+          candidates.push({ id: item.id.videoId, title: item.snippet?.title ?? '', channel: item.snippet?.channelTitle ?? '' })
+        }
+      }
     } catch (error) {
       console.warn(`  search failed for "${query}": ${error instanceof Error ? error.message : error}`)
     }
   }
-  return ids
+  return candidates
 }
 
 async function discoverWithRss() {
@@ -57,7 +74,7 @@ async function discoverWithRss() {
   } catch {
     return []
   }
-  const ids = []
+  const candidates = []
   for (const channel of config.channels ?? []) {
     if (!/^UC[\w-]+$/.test(channel.id ?? '')) continue
     try {
@@ -69,24 +86,45 @@ async function discoverWithRss() {
         continue
       }
       const xml = await response.text()
-      const matches = [...xml.matchAll(/<yt:videoId>([\w-]+)<\/yt:videoId>/g)]
-      ids.push(...matches.slice(0, 8).map((match) => match[1]))
+      for (const entry of xml.split(/<entry>/).slice(1, 9)) {
+        const id = entry.match(/<yt:videoId>([\w-]+)<\/yt:videoId>/)?.[1]
+        const title = decodeEntities(entry.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '')
+        if (id) candidates.push({ id, title, channel: channel.name })
+      }
     } catch (error) {
       console.warn(`  RSS failed for ${channel.name}: ${error instanceof Error ? error.message : error}`)
     }
   }
-  return ids
+  return candidates
 }
 
 const discovered = apiKey ? await discoverWithApi() : await discoverWithRss()
 const method = apiKey ? 'youtube_data_api_v3_search' : 'public_channel_rss'
-const fresh = [...new Set(discovered)].filter((id) => !known.has(id)).slice(0, maxNew)
-console.log(`Discovery: ${method}; ${discovered.length} candidates, ${fresh.length} new after deduplication.`)
 
 function titleKey(video) {
-  const normalized = video.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
-  return `${video.channel?.name ?? ''}|${normalized}`
+  return `${video.channel?.name ?? video.channel ?? ''}|${normalizeTitle(video.title ?? '')}`
 }
+
+// Deduplicate before capping: repeated titles from one channel must not consume
+// the whole run budget.
+const seenIds = new Set()
+const seenTitles = new Set(dataset.videos.map(titleKey))
+const fresh = discovered
+  .filter((candidate) => {
+    if (!candidate.id || seenIds.has(candidate.id) || known.has(candidate.id)) return false
+    seenIds.add(candidate.id)
+    if (candidate.title) {
+      const key = titleKey(candidate)
+      if (seenTitles.has(key)) return false
+      seenTitles.add(key)
+    }
+    return true
+  })
+  .slice(0, maxNew)
+  .map((candidate) => candidate.id)
+
+console.log(`Discovery: ${method}; ${discovered.length} candidates, ${fresh.length} new after deduplication.`)
+
 
 let changed = false
 if (fresh.length > 0) {

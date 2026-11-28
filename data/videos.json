@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T12:46:33.387Z",
+  "lastUpdated": "2026-11-28T12:55:55.660Z",
   "topic": "IELTS preparation",
   "description": "Publicly available IELTS preparation videos, organized by skill and study format. Metadata is read from public YouTube watch pages and oEmbed; no transcripts or copyrighted media are copied.",
   "collectionMethod": "public_watch_page_metadata + youtube_oembed; weekly:public_channel_rss",
@@ -88,7 +88,7 @@
       },
       "publishedAt": "2026-11-13T20:30:32-08:00",
       "durationSeconds": 1766,
-      "viewCount": 21708,
+      "viewCount": 21720,
       "likeCount": 174,
       "commentCount": null,
       "category": "Listening",
@@ -116,7 +116,53 @@
       "embeddable": true,
       "playabilityStatus": "OK",
       "metadataSource": "https://www.youtube.com/watch?v=ab8CL0Kpc4U&hl=en",
-      "retrievedAt": "2026-11-28T12:42:10.170Z"
+      "retrievedAt": "2026-11-28T12:55:54.777Z"
+    },
+    {
+      "id": "5rX4Lk-lo5Y",
+      "title": "IELTS Live Class - Listening Test - Zoos and Logerhead Turtles",
+      "description": "An IELTS listening section by www.aehelp.com \n\nGet all of our IELTS listening tests at https://www.aehelp.com/full-course/\n\nThis video is an IELTS listening example practice with answers. This playlist teaches important strategies for IELTS listening questions. Follow us on Facebook at www.facebook.com/WorldESLTutors. This video is part of a series that instructs the steps necessary to achieve a high score, between 7 to 9, on the IETLS listening section question. This class teaches you the skills that help you to reach success on this question during the audio dialogues. Follow the instructions carefully and make sure to practice. It is important to practice a lot for Listening with a British accent, so you can think quickly and confidently. Strategies will help with speed and comprehension and accuracy of answers. Enjoy. Follow us now on Twitter @aehelp",
+      "summary": "An IELTS listening section by www.aehelp.com This video is an IELTS listening example practice with answers. This playlist teaches important strategies for IELTS listening questions. Follow us on Facebook at www.facebook.com/WorldESLTutors. This video is part of a series that instructs the steps necessary to achieve a high score, between 7 to 9, on the IETLS listening section question. This class teaches you the s…",
+      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
+      "channel": {
+        "name": "AcademicEnglishHelp",
+        "id": "UCQ3A7Dnyz1_Fxaa5BCzAPMA"
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/5rX4Lk-lo5Y/default.jpg",
+        "medium": "https://i.ytimg.com/vi/5rX4Lk-lo5Y/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/5rX4Lk-lo5Y/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/5rX4Lk-lo5Y/maxresdefault.jpg"
+      },
+      "publishedAt": "2026-11-11T18:38:51-08:00",
+      "durationSeconds": 3680,
+      "viewCount": 3168,
+      "likeCount": 43,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [],
+      "youtubeCategory": "Education",
+      "tags": [
+        "IELTS",
+        "listening",
+        "section",
+        "audio",
+        "British",
+        "accent",
+        "part 1",
+        "part 2",
+        "part 3",
+        "part 4",
+        "vocabulary",
+        "practice"
+      ],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=5rX4Lk-lo5Y",
+      "embedUrl": "https://www.youtube.com/embed/5rX4Lk-lo5Y",
+      "embeddable": true,
+      "playabilityStatus": "OK",
+      "metadataSource": "https://www.youtube.com/watch?v=5rX4Lk-lo5Y&hl=en",
+      "retrievedAt": "2026-11-28T12:55:54.006Z"
     },
     {
       "id": "1JnMFXMwzCY",
@@ -212,7 +258,7 @@
       "embeddable": true,
       "playabilityStatus": "OK",
       "metadataSource": "https://www.youtube.com/watch?v=Jsh3u6npwEw&hl=en",
-      "retrievedAt": "2026-11-28T12:42:10.243Z"
+      "retrievedAt": "2026-11-28T12:55:55.035Z"
     },
     {
       "id": "f4IqChsROhM",
@@ -382,7 +428,7 @@
       },
       "publishedAt": "2026-07-10T04:00:28-07:00",
       "durationSeconds": 909,
-      "viewCount": 609701,
+      "viewCount": 609713,
       "likeCount": 14199,
       "commentCount": null,
       "category": "Reading",
@@ -413,7 +459,7 @@
       "embeddable": true,
       "playabilityStatus": "OK",
       "metadataSource": "https://www.youtube.com/watch?v=N0RxRl9allI&hl=en",
-      "retrievedAt": "2026-11-28T12:42:10.385Z"
+      "retrievedAt": "2026-11-28T12:55:54.918Z"
     },
     {
       "id": "h2uF03zKaCA",
@@ -654,7 +700,7 @@
       "embeddable": true,
       "playabilityStatus": "OK",
       "metadataSource": "https://www.youtube.com/watch?v=M_NP2v7rV8Y&hl=en",
-      "retrievedAt": "2026-11-28T12:42:10.452Z"
+      "retrievedAt": "2026-11-28T12:55:55.438Z"
     },
     {
       "id": "4eJqU7U1R5w",
@@ -1130,7 +1176,7 @@
       },
       "publishedAt": "2023-07-22T01:08:56-07:00",
       "durationSeconds": 7166,
-      "viewCount": 2617094,
+      "viewCount": 2617109,
       "likeCount": 69097,
       "commentCount": null,
       "category": "Reading",
@@ -1159,7 +1205,7 @@
       "embeddable": true,
       "playabilityStatus": "OK",
       "metadataSource": "https://www.youtube.com/watch?v=OtmUQwPVLko&hl=en",
-      "retrievedAt": "2026-11-28T12:42:10.841Z"
+      "retrievedAt": "2026-11-28T12:55:55.660Z"
     },
     {
       "id": "q7xCHfDRdug",
