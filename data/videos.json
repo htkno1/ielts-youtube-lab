@@ -2,7 +2,7 @@
   "lastUpdated": "2026-11-28T12:46:33.387Z",
   "topic": "IELTS preparation",
   "description": "Publicly available IELTS preparation videos, organized by skill and study format. Metadata is read from public YouTube watch pages and oEmbed; no transcripts or copyrighted media are copied.",
-  "collectionMethod": "public_watch_page_metadata + youtube_oembed; weekly:public_channel_rss; weekly:public_channel_rss",
+  "collectionMethod": "public_watch_page_metadata + youtube_oembed; weekly:public_channel_rss",
   "apiKeyUsed": false,
   "sources": [
     {
@@ -838,44 +838,6 @@
       "playabilityStatus": "OK",
       "metadataSource": "https://www.youtube.com/watch?v=u0BuspOplJw&hl=en",
       "retrievedAt": "2026-11-28T12:42:12.278Z"
-    },
-    {
-      "id": "aIqBxtrUodQ",
-      "title": "The ONLY IELTS Writing Task 2 Strategy You Need in 2027",
-      "description": "🚀 10% Off VIP Course- https://bit.ly/4dMMQmw\n_________________________________________________________\n👉🏻 Join my free 5-Day Writing Challenge for more IELTS Writing Task 2 strategies: https://bit.ly/484qBop\n_________________________________________________________\n\nIELTS Writing Task 2 is the second part of the writing test, where you are presented with a point of view, argument, or problem and asked to write an essay in response. Your essay should be in a formal style, at least 250 words, and you should aim to complete it in under 40 minutes.\n\nIn this video, you will learn a simple strategy that helped one of our students improve her score from Band 6.5 to Band 8. By fixing basic mistakes and focusing on planning, writing, and checking, she wrote essays that examiners look for. We’ll show you her first essay, the changes she made, and the final essay that scored Band 8.\n\nI've also a",
-      "summary": "IELTS Writing Task 2 is the second part of the writing test, where you are presented with a point of view, argument, or problem and asked to write an essay in response. Your essay should be in a formal style, at least 250 words, and you should aim to complete it in under 40 minutes. In this video, you will learn a simple strategy that helped one of our students improve her score from Band 6.5 to Band 8. By fixing…",
-      "summarySource": "Creator's public YouTube description (excerpt; not a transcript)",
-      "channel": {
-        "name": "IELTS Advantage",
-        "id": "UCXg7gy4XmPZEGr4kumPNGyQ"
-      },
-      "thumbnails": {
-        "default": "https://i.ytimg.com/vi/aIqBxtrUodQ/default.jpg",
-        "medium": "https://i.ytimg.com/vi/aIqBxtrUodQ/mqdefault.jpg",
-        "high": "https://i.ytimg.com/vi/aIqBxtrUodQ/hqdefault.jpg",
-        "maxres": "https://i.ytimg.com/vi/aIqBxtrUodQ/maxresdefault.jpg"
-      },
-      "publishedAt": "2025-01-10T03:46:59-08:00",
-      "durationSeconds": 2477,
-      "viewCount": 625532,
-      "likeCount": 17257,
-      "commentCount": null,
-      "category": "Writing",
-      "subtopics": [
-        "Task 2",
-        "Vocabulary"
-      ],
-      "youtubeCategory": "Education",
-      "tags": [
-        "IELTS"
-      ],
-      "language": null,
-      "url": "https://www.youtube.com/watch?v=aIqBxtrUodQ",
-      "embedUrl": "https://www.youtube.com/embed/aIqBxtrUodQ",
-      "embeddable": true,
-      "playabilityStatus": "OK",
-      "metadataSource": "https://www.youtube.com/watch?v=aIqBxtrUodQ&hl=en",
-      "retrievedAt": "2026-11-28T12:46:06.036Z"
     },
     {
       "id": "wzdG66VK75c",
