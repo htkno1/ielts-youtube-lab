@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T07:31:39.048Z",
+  "lastUpdated": "2026-12-07T07:33:37.876Z",
   "topic": "IELTS preparation",
   "description": "Publicly available IELTS preparation videos, organized by skill and study format. Metadata is read from public YouTube watch pages and oEmbed; no transcripts or copyrighted media are copied.",
   "collectionMethod": "public_watch_page_metadata + youtube_oembed; weekly:public_channel_rss",
@@ -1731,6 +1731,210 @@
       "playabilityStatus": "UNKNOWN (oEmbed verified)",
       "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DajDNOL4Y3dQ&format=json",
       "retrievedAt": "2026-11-30T07:31:37.677Z"
+    },
+    {
+      "id": "X0SHjqhcntk",
+      "title": "IELTS Live Class - Reading about a Very Special Island",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "AcademicEnglishHelp",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/X0SHjqhcntk/default.jpg",
+        "medium": "https://i.ytimg.com/vi/X0SHjqhcntk/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/X0SHjqhcntk/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/X0SHjqhcntk/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=X0SHjqhcntk",
+      "embedUrl": "https://www.youtube.com/embed/X0SHjqhcntk",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DX0SHjqhcntk&format=json",
+      "retrievedAt": "2026-12-07T07:33:35.150Z"
+    },
+    {
+      "id": "8joicZa50SY",
+      "title": "IELTS Reading UPDATES | Important Alert⚠️ By Asad Yaqub",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/8joicZa50SY/default.jpg",
+        "medium": "https://i.ytimg.com/vi/8joicZa50SY/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/8joicZa50SY/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/8joicZa50SY/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=8joicZa50SY",
+      "embedUrl": "https://www.youtube.com/embed/8joicZa50SY",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8joicZa50SY&format=json",
+      "retrievedAt": "2026-12-07T07:33:35.239Z"
+    },
+    {
+      "id": "KsMwWI4bhfQ",
+      "title": "The #1 Mistake In IELTS Listening #asadyaqub #ielts #ieltslistening",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/KsMwWI4bhfQ/default.jpg",
+        "medium": "https://i.ytimg.com/vi/KsMwWI4bhfQ/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/KsMwWI4bhfQ/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/KsMwWI4bhfQ/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=KsMwWI4bhfQ",
+      "embedUrl": "https://www.youtube.com/embed/KsMwWI4bhfQ",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DKsMwWI4bhfQ&format=json",
+      "retrievedAt": "2026-12-07T07:33:35.830Z"
+    },
+    {
+      "id": "0vBhdkFAIUY",
+      "title": "5 Vocabulary Swaps to Boost Your IELTS Writing Task 2 Score! ✍️ #shorts  #learnenglish #ielts",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "E2 IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/0vBhdkFAIUY/default.jpg",
+        "medium": "https://i.ytimg.com/vi/0vBhdkFAIUY/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/0vBhdkFAIUY/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/0vBhdkFAIUY/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Vocabulary"
+      ],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=0vBhdkFAIUY",
+      "embedUrl": "https://www.youtube.com/embed/0vBhdkFAIUY",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D0vBhdkFAIUY&format=json",
+      "retrievedAt": "2026-12-07T07:33:35.847Z"
+    },
+    {
+      "id": "UL8iu1fsD6k",
+      "title": "3 Steps to Write the Perfect IELTS Essay Introduction ✍️",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "E2 IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/UL8iu1fsD6k/default.jpg",
+        "medium": "https://i.ytimg.com/vi/UL8iu1fsD6k/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/UL8iu1fsD6k/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/UL8iu1fsD6k/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2",
+        "Essay structure"
+      ],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=UL8iu1fsD6k",
+      "embedUrl": "https://www.youtube.com/embed/UL8iu1fsD6k",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DUL8iu1fsD6k&format=json",
+      "retrievedAt": "2026-12-07T07:33:36.297Z"
+    },
+    {
+      "id": "pL4Ilu-L75s",
+      "title": "Stuck at IELTS 6.5? Find What’s Holding Back Your Writing",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "E2 IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/pL4Ilu-L75s/default.jpg",
+        "medium": "https://i.ytimg.com/vi/pL4Ilu-L75s/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/pL4Ilu-L75s/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/pL4Ilu-L75s/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=pL4Ilu-L75s",
+      "embedUrl": "https://www.youtube.com/embed/pL4Ilu-L75s",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DpL4Ilu-L75s&format=json",
+      "retrievedAt": "2026-12-07T07:33:36.558Z"
     }
   ]
 }
