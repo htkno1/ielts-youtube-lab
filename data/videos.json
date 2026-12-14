@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T07:33:37.876Z",
+  "lastUpdated": "2026-12-14T08:14:18.457Z",
   "topic": "IELTS preparation",
   "description": "Publicly available IELTS preparation videos, organized by skill and study format. Metadata is read from public YouTube watch pages and oEmbed; no transcripts or copyrighted media are copied.",
   "collectionMethod": "public_watch_page_metadata + youtube_oembed; weekly:public_channel_rss",
@@ -1935,6 +1935,241 @@
       "playabilityStatus": "UNKNOWN (oEmbed verified)",
       "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DpL4Ilu-L75s&format=json",
       "retrievedAt": "2026-12-07T07:33:36.558Z"
+    },
+    {
+      "id": "1qKhJfwE-zA",
+      "title": "How To Understand IELTS Essay Topic In Two Steps",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/1qKhJfwE-zA/default.jpg",
+        "medium": "https://i.ytimg.com/vi/1qKhJfwE-zA/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/1qKhJfwE-zA/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/1qKhJfwE-zA/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 2"
+      ],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=1qKhJfwE-zA",
+      "embedUrl": "https://www.youtube.com/embed/1qKhJfwE-zA",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1qKhJfwE-zA&format=json",
+      "retrievedAt": "2026-12-14T08:14:15.952Z"
+    },
+    {
+      "id": "NZvB3y2H4Gg",
+      "title": "IELTS Class Task 1 Writing - Line Graph on Recycling",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "AcademicEnglishHelp",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/NZvB3y2H4Gg/default.jpg",
+        "medium": "https://i.ytimg.com/vi/NZvB3y2H4Gg/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/NZvB3y2H4Gg/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/NZvB3y2H4Gg/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Writing",
+      "subtopics": [
+        "Task 1"
+      ],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=NZvB3y2H4Gg",
+      "embedUrl": "https://www.youtube.com/embed/NZvB3y2H4Gg",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DNZvB3y2H4Gg&format=json",
+      "retrievedAt": "2026-12-14T08:14:15.990Z"
+    },
+    {
+      "id": "myvg05IsBvk",
+      "title": "IELTS Listening Will Never Be Hard After This!",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/myvg05IsBvk/default.jpg",
+        "medium": "https://i.ytimg.com/vi/myvg05IsBvk/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/myvg05IsBvk/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/myvg05IsBvk/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=myvg05IsBvk",
+      "embedUrl": "https://www.youtube.com/embed/myvg05IsBvk",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dmyvg05IsBvk&format=json",
+      "retrievedAt": "2026-12-14T08:14:16.025Z"
+    },
+    {
+      "id": "i1Ch6Oy_0kA",
+      "title": "IELTS Listening Part 3 - A REAL HEADACHE! By Asad Yaqub",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/i1Ch6Oy_0kA/default.jpg",
+        "medium": "https://i.ytimg.com/vi/i1Ch6Oy_0kA/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/i1Ch6Oy_0kA/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/i1Ch6Oy_0kA/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Listening",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=i1Ch6Oy_0kA",
+      "embedUrl": "https://www.youtube.com/embed/i1Ch6Oy_0kA",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Di1Ch6Oy_0kA&format=json",
+      "retrievedAt": "2026-12-14T08:14:16.567Z"
+    },
+    {
+      "id": "6V8b24ry_yU",
+      "title": "IELTS in 2027 - Good News or Bad News",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/6V8b24ry_yU/default.jpg",
+        "medium": "https://i.ytimg.com/vi/6V8b24ry_yU/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/6V8b24ry_yU/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/6V8b24ry_yU/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Study Strategy",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=6V8b24ry_yU",
+      "embedUrl": "https://www.youtube.com/embed/6V8b24ry_yU",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D6V8b24ry_yU&format=json",
+      "retrievedAt": "2026-12-14T08:14:16.608Z"
+    },
+    {
+      "id": "aOpbevMRPd4",
+      "title": "IELTS TESTS - JANUARY 2027 Global Prediction By Asad Yaqub",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/aOpbevMRPd4/default.jpg",
+        "medium": "https://i.ytimg.com/vi/aOpbevMRPd4/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/aOpbevMRPd4/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/aOpbevMRPd4/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Study Strategy",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=aOpbevMRPd4",
+      "embedUrl": "https://www.youtube.com/embed/aOpbevMRPd4",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DaOpbevMRPd4&format=json",
+      "retrievedAt": "2026-12-14T08:14:16.614Z"
+    },
+    {
+      "id": "gPS2Tva3skw",
+      "title": "AC IELTS Reading - Read Faster, Score Higher By Asad Yaqub",
+      "description": null,
+      "summary": null,
+      "summarySource": null,
+      "channel": {
+        "name": "Asad Yaqub IELTS",
+        "id": null
+      },
+      "thumbnails": {
+        "default": "https://i.ytimg.com/vi/gPS2Tva3skw/default.jpg",
+        "medium": "https://i.ytimg.com/vi/gPS2Tva3skw/mqdefault.jpg",
+        "high": "https://i.ytimg.com/vi/gPS2Tva3skw/hqdefault.jpg",
+        "maxres": "https://i.ytimg.com/vi/gPS2Tva3skw/maxresdefault.jpg"
+      },
+      "publishedAt": null,
+      "durationSeconds": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "category": "Reading",
+      "subtopics": [],
+      "youtubeCategory": null,
+      "tags": [],
+      "language": null,
+      "url": "https://www.youtube.com/watch?v=gPS2Tva3skw",
+      "embedUrl": "https://www.youtube.com/embed/gPS2Tva3skw",
+      "embeddable": true,
+      "playabilityStatus": "UNKNOWN (oEmbed verified)",
+      "metadataSource": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DgPS2Tva3skw&format=json",
+      "retrievedAt": "2026-12-14T08:14:16.626Z"
     }
   ]
 }
